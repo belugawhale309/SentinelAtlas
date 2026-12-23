@@ -1,0 +1,83 @@
+name: Test and package Sentinel Atlas
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 3 * * 1'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: atlas-checks-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Prepare Rust
+        run: |
+          rustup toolchain install stable --profile minimal --component clippy,rustfmt --target wasm32-unknown-unknown
+          rustup default stable
+      - name: Validate reports, test Rust and WASM, build release
+        run: sh scripts/check.sh
+      - name: Archive the tested dashboard and Rust project
+        uses: actions/upload-artifact@v6
+        with:
+          name: SentinelAtlas
+          path: dist/SentinelAtlas-Rust.zip
+          if-no-files-found: error
+          retention-days: 14
+      - name: Prepare static site
+        if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: dist
+  publish:
+    needs: verify
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
+    permissions:
+      pages: write
+      id-token: write
+      contents: read
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Check the repository's Pages publishing source
+        id: pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          url="$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/pages"
+          status=$(curl -sS --fail-with-body --output "$RUNNER_TEMP/pages.json" --write-out '%{http_code}' -H "Authorization: Bearer $GH_TOKEN" "$url") || {
+            if [ "$status" = "404" ] || [ "$status" = "403" ]; then
+              echo '::notice::No Pages configuration visible. The tested release is in the build artifacts.'
+              exit 0
+            fi
+            exit 1
+          }
+          mode=$(jq -r '.build_type' "$RUNNER_TEMP/pages.json")
+          if [ "$mode" = 'workflow' ]; then
+            echo 'enabled=true' >> "$GITHUB_OUTPUT"
+          else
+            echo '::notice::Pages is configured to publish from a branch.'
+          fi
+      - name: Publish tested site when Pages uses GitHub Actions
+        if: steps.pages.outputs.enabled == 'true'
+        id: deployment
+        uses: actions/deploy-pages@v4

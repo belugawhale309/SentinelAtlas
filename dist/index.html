@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#080e19" />
+    <meta
+      name="description"
+      content="Explore sourced global reports of AI-enabled attacks and threats to AI infrastructure. Search organisations, dates and relationships."
+    />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; connect-src 'self'; img-src 'self' data:; font-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; base-uri 'none'; object-src 'none'; form-action 'none'"
+    />
+    <title>AI Attack Tracker · Sentinel Atlas</title>
+    <link rel="icon" href="assets/mark.svg" />
+    <link rel="preload" href="assets/inter.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="assets/space-grotesk.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="app.css" />
+    <script defer src="core.js"></script>
+    <script defer src="charts.js"></script>
+    <script defer src="analysis.js"></script>
+    <script defer src="network.js"></script>
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#content">Skip to results</a>
+    <header>
+      <div class="wrap top">
+        <button class="brand" aria-label="Sentinel Atlas home" data-a="home">
+          <img src="assets/mark.svg" width="36" height="39" alt="" /><span>Sentinel<span>Atlas</span></span>
+        </button>
+        <nav aria-label="Main" id="nav"></nav>
+        <div class="tools" id="tools"></div>
+      </div>
+    </header>
+    <main class="wrap">
+      <section id="scope" aria-label="Search and filters"></section>
+      <div id="content" tabindex="-1"><div class="loading" role="status">Loading incident reports…</div></div>
+    </main>
+    <footer class="wrap" id="foot"></footer>
+    <dialog id="modal" aria-labelledby="dialog-title"></dialog>
+    <div id="tip" role="tooltip" hidden></div>
+    <div id="notice" role="status" aria-live="polite" hidden></div>
+    <div id="live" class="sr" aria-live="polite"></div>
+    <noscript
+      >This dashboard requires JavaScript and WebAssembly.
+      <a href="incidents.json">Read source reports in JSON</a>.</noscript
+    >
+  </body>
+</html>
