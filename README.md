@@ -64,6 +64,10 @@ The CLI defaults to AI-enabled reports across all dates and prints JSON containi
 
 GitHub Actions runs the release checks on main pushes, pull requests, manual dispatch and weekly. The workflow produces a downloadable package. When Pages is configured to use GitHub Actions, successful main builds deploy the static dashboard. The **gh-pages** branch contains a standalone static copy for branch publishing. For branch hosting, choose **Settings → Pages → Deploy from a branch → gh-pages → /(root)**. Only one publishing source should be active. The build does not ingest headlines or infer new incidents.
 
+## Defence guide
+
+The **Defend** tab shows [a vendor-neutral technical guide](dist/defence-guide.md) to detection, exposure, response and lateral movement. It is design guidance and needs local testing.
+
 ## Live headlines and alerts
 
 The **Live** tab shows recent headlines that mention AI in connection with an attack. It is separate from the reviewed collection, and its items are **unverified**. They never change the map, counts, analytics or `dist/incidents.json`. A headline becomes a report only through [the review procedure](AGENTS.md).
