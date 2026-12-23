@@ -259,7 +259,7 @@ function methods() {
   return panel(
     'methods',
     sectionHead('methods', 'Attack methods', 'chart-pie') +
-      `<div class="donutrow"><svg viewBox="0 0 180 180" class="donut">${arcs}<text text-anchor="middle" x="90" y="92" font-size="32" font-weight="600" fill="white">${s.total}</text><text text-anchor="middle" x="90" y="113" font-size="14" fill="#a8bbd1">Incidents</text></svg><div class="ranking">${groups.map(([name, g], i) => `<button ${act('method', name)} class="key" style="--tone:${palette[i % palette.length]}"><i></i><span>${esc(name)}</span><b>${g.count}</b></button>`).join('')}</div></div>`,
+      `<div class="donutrow"><svg viewBox="0 0 180 180" class="donut">${arcs}<text text-anchor="middle" x="90" y="92" font-size="32" font-weight="600" fill="white">${s.total}</text><text text-anchor="middle" x="90" y="113" font-size="14" fill="#a8bbd1">Reports</text></svg><div class="ranking">${groups.map(([name, g], i) => `<button ${act('method', name)} class="key" style="--tone:${palette[i % palette.length]}"><i></i><span>${esc(name)}</span><b>${g.count}</b></button>`).join('')}</div></div>`,
     'method-panel',
   );
 }
