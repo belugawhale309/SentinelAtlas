@@ -1,0 +1,833 @@
+{
+ "checked": "2026-12-23T16:40:18Z",
+ "items": [
+  {
+   "id": "24fda12c3c3d5b68",
+   "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+   "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+   "source": "The Hacker News",
+   "published": "2026-12-23T15:29:06Z",
+   "seen": "2026-12-23T16:40:18Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "92804892b8134e21",
+   "title": "Kansas Governor Laura Kelly Issues Disaster Declaration, Executive Order in Response to Cyberattack",
+   "url": "https://databreaches.net/2026/12/23/kansas-governor-laura-kelly-issues-disaster-declaration-executive-order-in-response-to-cyberattack/",
+   "source": "DataBreaches.net",
+   "published": "2026-12-23T12:29:35Z",
+   "seen": "2026-12-23T16:40:18Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": false
+  },
+  {
+   "id": "b220218e8c7d6ebd",
+   "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+   "url": "https://databreaches.net/2026/12/23/ivanti-shuts-down-itsm-cloud-services-after-ai-driven-cyberattack/",
+   "source": "DataBreaches.net",
+   "published": "2026-12-23T12:29:14Z",
+   "seen": "2026-12-23T16:40:18Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "dec2ed7fb8992468",
+   "title": "AI-driven attack forces Ivanti to shut down its cloud ITSM platform",
+   "url": "https://www.helpnetsecurity.com/2026/12/23/ivanti-cloud-itsm-ai-attack-stolen-credentials/",
+   "source": "Help Net Security",
+   "published": "2026-12-23T09:18:19Z",
+   "seen": "2026-12-23T16:40:18Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "0fb8d22d48de3ca7",
+   "title": "Defending against agentic attacks without replacing your security stack",
+   "url": "https://www.helpnetsecurity.com/2026/12/23/sola-security-defending-against-agentic-cyberattacks/",
+   "source": "Help Net Security",
+   "published": "2026-12-23T08:08:56Z",
+   "seen": "2026-12-23T16:40:18Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": false
+  },
+  {
+   "id": "4d2284158daea8f5",
+   "title": "U.S. CISA adds ServiceNow and Apple flaws to its Known Exploited Vulnerabilities catalog",
+   "url": "https://securityaffairs.com/206230/hacking/u-s-cisa-adds-servicenow-and-apple-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
+   "source": "Security Affairs",
+   "published": "2026-12-23T07:59:58Z",
+   "seen": "2026-12-23T16:40:18Z",
+   "country": "United States",
+   "region": "North America",
+   "priority": false
+  },
+  {
+   "id": "ffd7935d7cc601df",
+   "title": "Wyoming links attack on state web servers to AI-assisted tools",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-22-wyoming-webserver-ki-werkzeuge",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-22T23:00:00Z",
+   "seen": "2026-12-23T16:40:18Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "ffce0510f103c402",
+   "title": "Japanese bank president cites AI attack after data breach at payment app Paydon",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-22-paydon-kagoshima-bank-ki-angriff",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-22T23:00:00Z",
+   "seen": "2026-12-23T16:40:18Z",
+   "country": "Japan",
+   "region": "Asia-Pacific",
+   "priority": true
+  },
+  {
+   "id": "fd9a91ec88cc4434",
+   "title": "AI framework tests email credentials from a list of 164,566 lines (ARTEX)",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-21-daily-dark-web-artex-mailzugaenge",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-22T23:00:00Z",
+   "seen": "2026-12-23T16:40:18Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "fc5190493a4ccc4a",
+   "title": "South Korean influencer platform Featuring suspects AI was used in data breach",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-22-featuring-influencer-plattform-ki-verdacht",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-22T23:00:00Z",
+   "seen": "2026-12-23T16:40:18Z",
+   "country": "South Korea",
+   "region": "Asia-Pacific",
+   "priority": true
+  },
+  {
+   "id": "ec4fb463ebc22ce8",
+   "title": "Website Streak Club stays offline after breach and points to era of AI-powered hacking",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-17-streak-club-einbruch-ki-zeitalter",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-22T23:00:00Z",
+   "seen": "2026-12-23T16:40:18Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "e37ba1e91a441fb0",
+   "title": "AI agents probe three cryptocurrency services for vulnerabilities (ARTEX)",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-22-inthecyber-artex-drei-kryptodienste",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-22T23:00:00Z",
+   "seen": "2026-12-23T16:40:18Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "dbebfb1252a28643",
+   "title": "Municipality of Rhodes fends off cyberattack and calls AI a weapon for hackers",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-16-rhodos-gemeinde-cyberangriff-abgewehrt-ki",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-22T23:00:00Z",
+   "seen": "2026-12-23T16:40:18Z",
+   "country": "Greece",
+   "region": "Europe",
+   "priority": true
+  },
+  {
+   "id": "d762d48db478a931",
+   "title": "Possibly AI-driven attacker targets CI secrets of the coding agent Open Interpreter",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-22-open-interpreter-ci-secrets-artex-merkmal",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-22T23:00:00Z",
+   "seen": "2026-12-23T16:40:18Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "d4fb68ed34a77366",
+   "title": "Supermarket chain Leclerc’s chief says AI was used in attack on loyalty card data",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-22-leclerc-kundenkarten-ki-angriff",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-22T23:00:00Z",
+   "seen": "2026-12-23T16:40:18Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "c9746e5937c303fa",
+   "title": "AI agent uses exposed credentials to take over a shop’s staging CMS (Cairn)",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-22-norforge-cairn-cms-zugangsdaten-2fa",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-22T23:00:00Z",
+   "seen": "2026-12-23T16:40:18Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "c5af0fb65b163bc6",
+   "title": "South Korean water utility K-water sees AI program behind breach of three systems",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-22-k-water-suedkorea-ki-programm",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-22T23:00:00Z",
+   "seen": "2026-12-23T16:40:18Z",
+   "country": "South Korea",
+   "region": "Asia-Pacific",
+   "priority": true
+  },
+  {
+   "id": "c593619bc41a03f0",
+   "title": "Official in Pakistan says AI was used in the attack on the Bank of Khyber",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-18-bank-of-khyber-ki-angabe-beamter",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-22T23:00:00Z",
+   "seen": "2026-12-23T16:40:18Z",
+   "country": "Pakistan",
+   "region": "Asia-Pacific",
+   "priority": true
+  },
+  {
+   "id": "b2fae9ca1e4ff7d2",
+   "title": "Admin account at German deal site mydealz says AI is why the site was hacked",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-19-mydealz-nutzerdaten-ki-konto-admin",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-22T23:00:00Z",
+   "seen": "2026-12-23T16:40:18Z",
+   "country": "Germany",
+   "region": "Europe",
+   "priority": true
+  },
+  {
+   "id": "b111c8018b55d5bb",
+   "title": "Booking system Planyo reports unauthorized AI-assisted access and data theft",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-21-planyo-buchungssystem-ki-agent",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-22T23:00:00Z",
+   "seen": "2026-12-23T16:40:18Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "ad66c9d2173b429d",
+   "title": "Croatia’s cybersecurity center confirms series of attacks using AI agents",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-17-ncsc-hr-ki-agenten-kroatien",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-22T23:00:00Z",
+   "seen": "2026-12-23T16:40:18Z",
+   "country": "Croatia",
+   "region": "Europe",
+   "priority": true
+  },
+  {
+   "id": "aba7fe66dd6d0e0a",
+   "title": "GitHub workflows with ARTEX traces try to get into other organizations’ cloud accounts",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-16-artex-github-workflows-cloud-konten",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-22T23:00:00Z",
+   "seen": "2026-12-23T16:40:18Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "ab07c76de9ba35c0",
+   "title": "After breach at booking provider Feratel, expert says every attacker now probably uses AI",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-17-feratel-deskline-ki-vermutung",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-22T23:00:00Z",
+   "seen": "2026-12-23T16:40:18Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "a8d0bebfb78d194e",
+   "title": "AI agents attack hundreds of exposed Vite servers and harvest credentials (ARTEX)",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-23-qianxin-artex-583-vite-adressen",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-22T23:00:00Z",
+   "seen": "2026-12-23T16:40:18Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "a36e3825dc04489b",
+   "title": "Head of Spain’s cybersecurity institute says gangs using AI are behind attack wave",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-19-spanien-angriffswelle-incibe-banden-ki",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-22T23:00:00Z",
+   "seen": "2026-12-23T16:40:18Z",
+   "country": "Spain",
+   "region": "Europe",
+   "priority": true
+  },
+  {
+   "id": "a06d6f3840c3fccd",
+   "title": "IT chief at Canada’s Thompson Rivers University reports daily attacks using AI tools",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-22-thompson-rivers-university-ki-angriffe",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-22T23:00:00Z",
+   "seen": "2026-12-23T16:40:18Z",
+   "country": "Canada",
+   "region": "North America",
+   "priority": true
+  },
+  {
+   "id": "9b179812e95b865e",
+   "title": "Extortionist uses AI agent Kimi Code to hunt for data in a company network",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-16-defion-kimi-code-datenerpressung",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-22T23:00:00Z",
+   "seen": "2026-12-23T16:40:18Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "9914c014d4acbf3c",
+   "title": "German city of Ratingen ties attacks on school servers to global wave using AI tools",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-22-ratingen-schulserver-ki-angriffswelle",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-22T23:00:00Z",
+   "seen": "2026-12-23T16:40:18Z",
+   "country": "Germany",
+   "region": "Europe",
+   "priority": true
+  },
+  {
+   "id": "90c8ccd8e89d4f17",
+   "title": "Opper, a subscription provider for French newspapers, suspects AI tools behind breach",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-23-opper-presse-abonnements-ki-werkzeuge",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-22T23:00:00Z",
+   "seen": "2026-12-23T16:40:18Z",
+   "country": "France",
+   "region": "Europe",
+   "priority": true
+  },
+  {
+   "id": "8b9504ab6742764d",
+   "title": "AI agent swarms spend a week probing lending platform Kamino for weaknesses (ARTEX)",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-22-kamino-ki-agentenschwaerme-artex",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-22T23:00:00Z",
+   "seen": "2026-12-23T16:40:18Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "892aa79777f1a0ca",
+   "title": "AI-assisted attack steals test reports and user sessions from an unnamed company",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-22-cloudflare-vorschau-adressen-ki-angriff",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-22T23:00:00Z",
+   "seen": "2026-12-23T16:40:18Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "8867f39274958454",
+   "title": "AI agent tricks online service’s AI agent into giving up keys to partner systems (ARTEX)",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-23-red-security-artex-taeuscht-ki-agent",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-22T23:00:00Z",
+   "seen": "2026-12-23T16:40:18Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "844de32c45dadee0",
+   "title": "Extortionists who say they use AI claim data theft from US Postal Service (The Cabal)",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-22-usps-the-cabal-artex-erpressergruppe",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-22T23:00:00Z",
+   "seen": "2026-12-23T16:40:18Z",
+   "country": "United States",
+   "region": "North America",
+   "priority": true
+  },
+  {
+   "id": "8305d33b1ab69339",
+   "title": "French news site Les Jours blames outage on AI-assisted attack",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-22-les-jours-onlinemagazin-ki-angriff",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-22T23:00:00Z",
+   "seen": "2026-12-23T16:40:18Z",
+   "country": "France",
+   "region": "Europe",
+   "priority": true
+  },
+  {
+   "id": "8082b4da2b557492",
+   "title": "Finland’s largest medical lab company Fimlab reports AI-assisted breach",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-22-fimlab-formulardienst-ki-einbruch",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-22T23:00:00Z",
+   "seen": "2026-12-23T16:40:18Z",
+   "country": "Finland",
+   "region": "Europe",
+   "priority": true
+  },
+  {
+   "id": "806713a1efb2edb6",
+   "title": "German bookseller Hugendubel points to AI after second cyberattack in four weeks",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-19-hugendubel-zweiter-angriff-ki",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-22T23:00:00Z",
+   "seen": "2026-12-23T16:40:18Z",
+   "country": "Germany",
+   "region": "Europe",
+   "priority": true
+  },
+  {
+   "id": "7dbfc6907483744d",
+   "title": "Attacker uses AI agents against software provider Bullhorn and steals customer data",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-18-bullhorn-ki-agenten-kundendaten",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-22T23:00:00Z",
+   "seen": "2026-12-23T16:40:18Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "7b9a429fdfd998b9",
+   "title": "CEO of security company CloudSEK reports massive AI attack by extortionists (WhiteArmor)",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-23-cloudsek-whitearmor-ki-angriff",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-22T23:00:00Z",
+   "seen": "2026-12-23T16:40:18Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "7798c732afcd5d9e",
+   "title": "Bangladesh’s central bank suspects AI behind coordinated attacks on banks",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-22-bangladesch-banken-ki-operation",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-22T23:00:00Z",
+   "seen": "2026-12-23T16:40:18Z",
+   "country": "Bangladesh",
+   "region": "Asia-Pacific",
+   "priority": true
+  },
+  {
+   "id": "7702096c7fc8c386",
+   "title": "Database platform NocoDB reports AI-driven attack that reached its cloud account",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-16-nocodb-cloud-ki-angriff",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-22T23:00:00Z",
+   "seen": "2026-12-23T16:40:18Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "5c6dcb0bbe163b22",
+   "title": "Attack on German exchange service DAAD was surely AI-assisted, secretary general says",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-22-daad-ki-gestuetzter-angriff",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-22T23:00:00Z",
+   "seen": "2026-12-23T16:40:18Z",
+   "country": "Germany",
+   "region": "Europe",
+   "priority": true
+  },
+  {
+   "id": "574e1259ed098e10",
+   "title": "US historian suspects AI agents were used to hijack his YouTube channel",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-22-sean-munger-youtube-kanal-ki-agenten",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-22T23:00:00Z",
+   "seen": "2026-12-23T16:40:18Z",
+   "country": "United States",
+   "region": "North America",
+   "priority": true
+  },
+  {
+   "id": "48a74497d7c66232",
+   "title": "AI framework attacks German Aerospace Center, European research networks (ARTEX, Flyfire)",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-22-dlr-forschungsnetze-artex-flyfire",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-22T23:00:00Z",
+   "seen": "2026-12-23T16:40:18Z",
+   "country": "Germany",
+   "region": "Europe",
+   "priority": true
+  },
+  {
+   "id": "42d51522437f3aee",
+   "title": "Belize’s prime minister warns about AI after cyberattack on Belize Bank",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-22-belize-bank-onlinebanking-premier-ki",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-22T23:00:00Z",
+   "seen": "2026-12-23T16:40:18Z",
+   "country": "Belize",
+   "region": "Latin America",
+   "priority": true
+  },
+  {
+   "id": "3b764de8528b1e60",
+   "title": "Author of Australian village website says AI agent may have orchestrated attack",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-18-north-arm-cove-dorfwebsite",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-22T23:00:00Z",
+   "seen": "2026-12-23T16:40:18Z",
+   "country": "Australia",
+   "region": "Asia-Pacific",
+   "priority": true
+  },
+  {
+   "id": "399d1adef86900c6",
+   "title": "After attack on university in Valencia, vice-rector cites AI as driver of attacks",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-20-upv-valencia-ki-lagesatz",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-22T23:00:00Z",
+   "seen": "2026-12-23T16:40:18Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "386c2417aa37f7d6",
+   "title": "Sparda-Bank Baden-Württemberg says debit card was suspended after attack using AI",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-22-sparda-bank-bw-blue-debit-ki-angriff",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-22T23:00:00Z",
+   "seen": "2026-12-23T16:40:18Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "32cf97bdd1e9b96a",
+   "title": "Norwegian foundation suspects AI behind breach of grant application portal Lyfti",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-22-lyfti-antragsportal-stiftungen-ki",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-22T23:00:00Z",
+   "seen": "2026-12-23T16:40:18Z",
+   "country": "Norway",
+   "region": "Europe",
+   "priority": true
+  },
+  {
+   "id": "318c32e6cf128c69",
+   "title": "Austrian messaging app Franz reports days of AI-driven attacks",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-17-franz-messenger-ki-angriffe",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-22T23:00:00Z",
+   "seen": "2026-12-23T16:40:18Z",
+   "country": "Austria",
+   "region": "Europe",
+   "priority": true
+  },
+  {
+   "id": "23ef05f104df6f3b",
+   "title": "Swiss insurer Vaudoise says criminals used AI agents to steal personal data",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-22-vaudoise-ki-agenten-datendiebstahl",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-22T23:00:00Z",
+   "seen": "2026-12-23T16:40:18Z",
+   "country": "Switzerland",
+   "region": "Europe",
+   "priority": true
+  },
+  {
+   "id": "22e1df611e239fcf",
+   "title": "AI agent chains three web application flaws and retrieves 7,156 documents",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-22-cloudflare-ki-agent-7156-dokumente",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-22T23:00:00Z",
+   "seen": "2026-12-23T16:40:18Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "20daa2b0f4cafba9",
+   "title": "AI agent replaces downloads on game sites with malware (pentestcode)",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-22-censys-pentestcode-downloads-spieleseiten",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-22T23:00:00Z",
+   "seen": "2026-12-23T16:40:18Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "1bb946e260c3c28d",
+   "title": "Attackers take over an Auth0 tenant, likely with an AI framework (pentest2browser)",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-16-okta-auth0-pentest2browser",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-22T23:00:00Z",
+   "seen": "2026-12-23T16:40:18Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "173f27e5e6678eb9",
+   "title": "Attackers hijack 118 websites to serve iPhone exploits, possibly with AI help (Coruna)",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-17-netskope-coruna-118-websites",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-22T23:00:00Z",
+   "seen": "2026-12-23T16:40:18Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "13be7d2b4dbbbb3a",
+   "title": "Attacker pushes cryptominer through signage platform Yodeck, likely with AI help",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-21-yodeck-bildschirme-kryptominer-ki",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-22T23:00:00Z",
+   "seen": "2026-12-23T16:40:18Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "11868b02c5b82d8f",
+   "title": "Fake Cloudflare check installs loader possibly built with AI (Lorem Ipsum)",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-16-huntress-lorem-ipsum-loader",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-22T23:00:00Z",
+   "seen": "2026-12-23T16:40:18Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "2be737720a683112",
+   "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+   "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+   "source": "The Hacker News",
+   "published": "2026-12-22T14:53:38Z",
+   "seen": "2026-12-23T16:40:18Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "bb73f0e284fd8ac2",
+   "title": "AI Agents Target Over 130 Defense and Aerospace Organizations in Hacking Campaign",
+   "url": "https://securityaffairs.com/206169/hacking/ai-agents-target-over-130-defense-and-aerospace-organizations-in-hacking-campaign.html",
+   "source": "Security Affairs",
+   "published": "2026-12-22T14:28:09Z",
+   "seen": "2026-12-23T16:40:18Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "93c06b4131338613",
+   "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+   "url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+   "source": "The Hacker News",
+   "published": "2026-12-22T12:00:00Z",
+   "seen": "2026-12-23T16:40:18Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "70d820187e887d4f",
+   "title": "Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack",
+   "url": "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108",
+   "source": "The Register",
+   "published": "2026-12-22T11:26:00Z",
+   "seen": "2026-12-23T16:40:18Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "b5cae896428d8e68",
+   "title": "Attacks Using AI Agents to Exploit a .NET Framework Vulnerability (CVE-2026-142748)",
+   "url": "https://blogs.jpcert.or.jp/en/2026/12/ai_using_nemesiis.html",
+   "source": "JPCERT/CC",
+   "published": "2026-12-22T06:57:00Z",
+   "seen": "2026-12-23T16:40:18Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "786cf8adb2414a04",
+   "title": "CBK Tightens AI Rules For Payment Providers Over Identity Fraud",
+   "url": "https://cioafrica.co/cbk-tightens-ai-rules-for-payment-providers-over-identity-fraud/",
+   "source": "CIO Africa",
+   "published": "2026-12-22T05:35:09Z",
+   "seen": "2026-12-23T16:40:18Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "91576d581770880a",
+   "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+   "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
+   "source": "The Hacker News",
+   "published": "2026-12-21T15:10:41Z",
+   "seen": "2026-12-23T16:40:18Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "7aa757f5d3edf31d",
+   "title": "How to Prove Your AI Guardrails Stop Real Attacks",
+   "url": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+   "source": "The Hacker News",
+   "published": "2026-12-18T11:25:19Z",
+   "seen": "2026-12-23T16:40:18Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": false
+  },
+  {
+   "id": "e5c3fe598c2d5f28",
+   "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+   "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+   "source": "The Hacker News",
+   "published": "2026-12-18T05:21:43Z",
+   "seen": "2026-12-23T16:40:18Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "9dc4d25912dc5651",
+   "title": "Inception joins the ARTEX hacking party",
+   "url": "https://www.theregister.com/cyber-crime/2026/12/17/inception-joins-the-artex-hacking-party/5317534",
+   "source": "The Register",
+   "published": "2026-12-17T22:28:50Z",
+   "seen": "2026-12-23T16:40:18Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "1ed22a78dd6d1e72",
+   "title": "Spyware maker vibe coded a zero-click exploit in WeChat",
+   "url": "https://www.theregister.com/research/2026/12/17/spyware-maker-vibe-coded-a-zero-click-exploit-in-wechat/5317501",
+   "source": "The Register",
+   "published": "2026-12-17T22:02:00Z",
+   "seen": "2026-12-23T16:40:18Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": false
+  },
+  {
+   "id": "e6cf911229e1d4d6",
+   "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+   "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+   "source": "The Hacker News",
+   "published": "2026-12-17T18:55:47Z",
+   "seen": "2026-12-23T16:40:18Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "f082c606ec2f00a3",
+   "title": "US Justice Department caught up in AI-powered NemesIIS hacking spree",
+   "url": "https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290",
+   "source": "The Register",
+   "published": "2026-12-17T15:34:00Z",
+   "seen": "2026-12-23T16:40:18Z",
+   "country": "United States",
+   "region": "North America",
+   "priority": true
+  },
+  {
+   "id": "f24d849116e4b71a",
+   "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
+   "url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+   "source": "The Hacker News",
+   "published": "2026-12-17T14:24:20Z",
+   "seen": "2026-12-23T16:40:18Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  }
+ ],
+ "sources": [
+  {
+   "name": "AI hacking incidents (Frank Ully)",
+   "ok": true
+  },
+  {
+   "name": "The Record",
+   "ok": true
+  },
+  {
+   "name": "The Hacker News",
+   "ok": true
+  },
+  {
+   "name": "Help Net Security",
+   "ok": true
+  },
+  {
+   "name": "Security Affairs",
+   "ok": true
+  },
+  {
+   "name": "The Register",
+   "ok": true
+  },
+  {
+   "name": "Securelist",
+   "ok": true
+  },
+  {
+   "name": "DataBreaches.net",
+   "ok": true
+  },
+  {
+   "name": "NCSC UK",
+   "ok": true
+  },
+  {
+   "name": "CERT-FR",
+   "ok": true
+  },
+  {
+   "name": "JPCERT/CC",
+   "ok": true
+  },
+  {
+   "name": "TechCentral",
+   "ok": true
+  },
+  {
+   "name": "CIO Africa",
+   "ok": true
+  },
+  {
+   "name": "CiberLATAM",
+   "ok": true
+  }
+ ]
+}
