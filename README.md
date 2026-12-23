@@ -76,6 +76,7 @@ The **Live** tab shows recent headlines that mention AI in connection with an at
 - [scripts/live.py](scripts/live.py) reads the listed public feeds. Results from the last seven days are stored on the `live` branch, which the dashboard reads from `raw.githubusercontent.com`.
 - New priority headlines open or update one GitHub issue per day, labelled `ai-attack-alert`. To be notified, choose **Watch → Custom → Issues** on this repository.
 - For Slack or Discord alerts, add an incoming webhook address as the Actions secret `ALERT_WEBHOOK_URL`. Never commit that address.
+- To test delivery, run the live workflow by hand with **test_alert** selected. It posts one public issue marked as a test. Close it afterwards.
 
 ## Attribution and licence
 

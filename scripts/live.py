@@ -170,6 +170,18 @@ def payload(items, url, page):
     return {'text': text.replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;')}
 
 
+def sample(now):
+    """A clearly labelled item that checks alert delivery without reading any feed."""
+    return {'title': 'TEST ONLY. No attack has been reported and no action is needed.',
+            'url': 'https://belugawhale309.github.io/SentinelAtlas/', 'source': 'Sentinel Atlas alert test',
+            'published': stamp(now), 'country': 'Unspecified'}
+
+
+def save_alert(path, items):
+    path.write_text(markdown(items) if items else '')
+    path.with_suffix('.json').write_text(json.dumps(items))
+
+
 def collect(now):
     def read(pair):
         name, url = pair
@@ -190,10 +202,16 @@ def collect(now):
 def main():
     args = argparse.ArgumentParser(description=__doc__)
     args.add_argument('--previous', type=Path)
-    args.add_argument('--output', type=Path, required=True)
+    args.add_argument('--output', type=Path)
+    args.add_argument('--test', action='store_true', help='write a test alert and stop')
     args.add_argument('--alert', type=Path, required=True)
-    args = args.parse_args()
+    parser, args = args, args.parse_args()
     now = dt.datetime.now(UTC).replace(microsecond=0)
+    if args.test:
+        save_alert(args.alert, [sample(now)])
+        return
+    if not args.output:
+        parser.error('--output is required')
     results = collect(now)
     for name, items, error in results:
         print(f'{name}: {error or str(len(items)) + " matching"}')
@@ -205,8 +223,7 @@ def main():
     # The first run covers one day, so a new install does not alert on a week of history.
     day = stamp(now - dt.timedelta(days=1))[:10]
     urgent = [x for x in fresh if x['priority'] and (seeded or x['published'][:10] >= day)]
-    args.alert.write_text(markdown(urgent) if urgent else '')
-    args.alert.with_suffix('.json').write_text(json.dumps(urgent))
+    save_alert(args.alert, urgent)
     sources = [{'name': name, 'ok': not error} for name, _, error in results]
     # Save on a change, or every 30 minutes so readers can tell that checks still run.
     due = old.get('checked', '') <= stamp(now - dt.timedelta(minutes=29))
