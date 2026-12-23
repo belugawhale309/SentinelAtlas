@@ -2859,3 +2859,13 @@ div.source-row {
 .page-heading a.btn {
   text-decoration: none;
 }
+@media (min-width: 961px) and (max-width: 1400px) {
+  .tools .fresh {
+    display: none;
+  }
+}
+@media (min-width: 961px) and (max-width: 1120px) {
+  nav button .ico {
+    display: none;
+  }
+}
