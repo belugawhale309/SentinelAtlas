@@ -221,3 +221,15 @@ test('the collection covers each region', () => {
   for (const [region, names] of Object.entries(regions))
     assert.ok(names.some((name) => countries[name]?.count > 0), `${region} has no report`);
 });
+
+test('the defence guide renders fully and escapes markup', () => {
+  const ctx = createContext({ document: { querySelector: () => null } });
+  runInContext(load('core.js').toString(), ctx);
+  runInContext(load('defend.js').toString(), ctx);
+  const show = (text) => runInContext('renderGuide', ctx)(text);
+  const html = show(load('defence-guide.md').toString());
+  assert.equal(html.match(/<h2>/g).length, 10);
+  assert.equal(html.match(/<table>/g).length, 5);
+  assert.doesNotMatch(html, /\*\*|^\||```|https?:/m);
+  assert.doesNotMatch(show('<img src=x onerror=1> **<b>**'), /<img/);
+});
