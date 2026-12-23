@@ -4,6 +4,44 @@ Explore publicly documented attacks that used AI. The dashboard opens on the las
 
 **[Open the live dashboard](https://belugawhale309.github.io/SentinelAtlas/)** · [Browse the evidence](dist/incidents.json) · [Download the Rust project](https://github.com/belugawhale309/SentinelAtlas/raw/refs/heads/main/dist/SentinelAtlas-Rust.zip) · [Build history](https://github.com/belugawhale309/SentinelAtlas/actions)
 
+**Public link:** https://belugawhale309.github.io/SentinelAtlas/ opens in any modern browser. No account or installation is needed.
+
+![Overview with the global map, report trends and headline counts](https://raw.githubusercontent.com/belugawhale309/SentinelAtlas/main/docs/screenshots/overview.webp)
+
+## Screens
+
+| Live headlines (unverified) | Incident ledger |
+|---|---|
+| ![Live tab with recent headlines, region filters and an unverified notice](https://raw.githubusercontent.com/belugawhale309/SentinelAtlas/main/docs/screenshots/live.webp) | ![Table of reviewed reports with country, method, source type and outcome](https://raw.githubusercontent.com/belugawhale309/SentinelAtlas/main/docs/screenshots/incidents.webp) |
+| **Analytics** | **Knowledge graph** |
+| ![Timeline comparing all reports with confirmed compromises](https://raw.githubusercontent.com/belugawhale309/SentinelAtlas/main/docs/screenshots/analytics.webp) | ![Graph linking an organisation to its sector, country and related entities](https://raw.githubusercontent.com/belugawhale309/SentinelAtlas/main/docs/screenshots/graph.webp) |
+| **Defence guide** | **Mobile** |
+| ![Defend tab with vendor-neutral technical guidance](https://raw.githubusercontent.com/belugawhale309/SentinelAtlas/main/docs/screenshots/defend.webp) | <img src="https://raw.githubusercontent.com/belugawhale309/SentinelAtlas/main/docs/screenshots/mobile.webp" alt="Overview on a phone-sized screen" width="260"> |
+
+Screenshots were taken on 23 December 2026. Live headlines and counts change.
+
+## Validation and confidence
+
+Confidence here is a judgement about each part of the project, with its reason. It is not a measured probability, and individual reports are not scored.
+
+| Part | Confidence | Why |
+|---|---|---|
+| Reports match their cited sources | **High** | Each source is reviewed before entry. Automated checks cover dates, IDs, links and required fields. |
+| Counts, filters and charts match the dataset | **High** | Native and WebAssembly tests run on every change. |
+| An incident took place as described | **Medium to high** | Of the 80 reports, 34 are disclosures by the affected organisation, 16 are direct research, 5 come from authorities and 25 are attributed reporting. |
+| AI was used in the attack | **Medium** | Many claims come from victims or investigators and cannot be checked independently. Some are disputed. |
+| Global coverage | **Low** | The collection is selective. A country with few or no reports is not necessarily safer. |
+| Live headlines | **Low** | Matched automatically and not reviewed. Some may be wrong or unrelated to AI attacks. |
+| Timely alerts | **Low** | A test alert was posted successfully. No automatic scheduled run had been observed when this was written. |
+| Defence guide | **Medium** | Based on techniques in published reports. It needs local engineering and testing. |
+
+**Checks on 23 December 2026**
+
+- The public site opened without signing in and showed no browser errors.
+- 74 of the 80 source links opened in an automated check. The other 6 publishers refused automated access (HTTP 403), so open those in a browser. This check tested access only. It did not re-read every article.
+- The page header and layout fitted at 26 widths from 320 to 1920 pixels.
+- Release checks passed: data validation, Rust and WebAssembly tests, and offline tests of the live feed.
+
 ## Investigate an organisation
 
 1. Search a company name, technique, provider or actor. Use **Primary names only** to exclude related mentions. An outcome refers to the primary subject of a report.
