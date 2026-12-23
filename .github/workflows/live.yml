@@ -3,6 +3,11 @@ on:
   schedule:
     - cron: '2-59/5 * * * *'
   workflow_dispatch:
+    inputs:
+      test_alert:
+        description: Send one clearly labelled test alert and skip the feeds
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -19,11 +24,16 @@ jobs:
     timeout-minutes: 8
     env:
       LIVE_PAGE: https://belugawhale309.github.io/SentinelAtlas/
+      TEST_ALERT: ${{ inputs.test_alert == true }}
     steps:
       - uses: actions/checkout@v6
         with:
           persist-credentials: false
+      - name: Prepare a test alert
+        if: env.TEST_ALERT == 'true'
+        run: python3 scripts/live.py --test --alert "$RUNNER_TEMP/alert.md"
       - name: Load the previous headlines
+        if: env.TEST_ALERT != 'true'
         run: |
           code=0
           git ls-remote --exit-code --heads origin live > /dev/null || code=$?
@@ -36,6 +46,7 @@ jobs:
             exit "$code"
           fi
       - name: Read public feeds
+        if: env.TEST_ALERT != 'true'
         run: python3 scripts/live.py --previous "$RUNNER_TEMP/live/live.json" --output "$RUNNER_TEMP/live/live.json" --alert "$RUNNER_TEMP/alert.md"
       - name: Alert watchers through a daily issue
         env:
@@ -44,6 +55,7 @@ jobs:
         run: |
           [ -s "$RUNNER_TEMP/alert.md" ] || exit 0
           title="AI attack alerts $(date -u +%F)"
+          [ "$TEST_ALERT" = true ] && title="TEST: AI attack alert"
           gh label create ai-attack-alert --color B60205 --description 'Unverified live headlines' 2>/dev/null || true
           gh issue list --label ai-attack-alert --state open --json number,title > "$RUNNER_TEMP/issues.json"
           number=$(jq -r --arg t "$title" '[.[] | select(.title == $t)][0].number // empty' "$RUNNER_TEMP/issues.json")
@@ -51,6 +63,7 @@ jobs:
             gh issue comment "$number" --body-file "$RUNNER_TEMP/alert.md"
           else
             gh issue create --title "$title" --label ai-attack-alert --body-file "$RUNNER_TEMP/alert.md"
+            [ "$TEST_ALERT" = true ] && exit 0
             for old in $(jq -r '.[] | select(.title | startswith("AI attack alerts ")) | .number' "$RUNNER_TEMP/issues.json"); do
               gh issue close "$old"
             done
@@ -60,6 +73,7 @@ jobs:
           ALERT_WEBHOOK_URL: ${{ secrets.ALERT_WEBHOOK_URL }}
         run: python3 scripts/alert.py "$RUNNER_TEMP/alert.json"
       - name: Save the headlines
+        if: env.TEST_ALERT != 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |

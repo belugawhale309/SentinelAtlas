@@ -71,6 +71,10 @@ class LiveFeed(unittest.TestCase):
         self.assertEqual(sent['allowed_mentions'], {'parse': []})
         self.assertLess(len(sent['content']), 2000)
 
+    def test_sample_alert_is_labelled(self):
+        for text in (live.markdown([live.sample(NOW)]), live.payload([live.sample(NOW)], 'https://hooks.slack.com/x', '')['text']):
+            self.assertIn('TEST ONLY', text)
+
     def test_alert_neutralises_markup_and_mentions(self):
         x = self.one('AI breach ](https://evil.example) @someone &lt;img src=x&gt;')
         text = live.markdown([x])
