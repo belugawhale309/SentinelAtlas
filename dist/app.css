@@ -2754,3 +2754,50 @@ div.source-row {
     font-size: 0.76rem;
   }
 }
+
+.live-note {
+  color: var(--muted);
+  font-size: 0.875rem;
+  line-height: 1.6;
+  margin: 12px 0 16px;
+}
+.live-note b {
+  color: var(--fg);
+}
+.live-note.warn {
+  color: #ffb454;
+}
+.live-regions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+.live-regions [aria-pressed='true'] {
+  color: var(--aqua);
+  border-color: var(--aqua);
+}
+.live-list {
+  list-style: none;
+  margin: 0;
+  padding: 4px var(--pad);
+}
+.live-list li {
+  padding: 14px 0;
+  border-bottom: 1px solid var(--edge);
+}
+.live-list li:last-child {
+  border: 0;
+}
+.live-list a {
+  color: var(--fg);
+  font-weight: 560;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.live-list small {
+  display: block;
+  margin-top: 5px;
+  color: var(--muted);
+  font-size: 0.83rem;
+}
