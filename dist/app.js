@@ -1,12 +1,14 @@
 'use strict';
 const pages = [
   ['overview', 'Overview', 'layout-dashboard'],
+  ['live', 'Live', 'radar'],
   ['incidents', 'Incidents', 'list-filter'],
   ['analytics', 'Analytics', 'chart-column'],
   ['graph', 'Knowledge graph', 'network'],
 ];
 const titles = {
   overview: 'AI Attack Tracker',
+  live: 'Live headlines',
   incidents: 'Incident ledger',
   analytics: 'Attack analytics',
   graph: 'Entity explorer',
@@ -26,6 +28,10 @@ function chrome() {
   drawScope();
 }
 function drawScope() {
+  if (view === 'live') {
+    $('#scope').innerHTML = liveHead();
+    return;
+  }
   const fields = [
     ['country', 'All countries', 'globe-2'],
     ['role', 'Both AI roles', 'shield'],
@@ -138,6 +144,7 @@ function render(refresh = true, keepInput = false) {
     body =
       `<div class="facts"><span><b>${s.orgs}</b> primary ${plural(s.orgs, 'organisation')}</span><span><b>${s.campaigns}</b> ${plural(s.campaigns, 'campaign')}</span><span><b>${s.compromised}</b> compromised</span><span><b>${s.attempted}</b> attempted</span><span><b>${s.unclear}</b> unclear</span>${s.fraud ? `<span><b>${s.fraud}</b> fraud</span>` : ''}${s.misuse ? `<span><b>${s.misuse}</b> misuse</span>` : ''}${btn('sub', 'Show timeline', 'calendar-range', 'timeline', 'text')}</div>` +
       table();
+  else if (view === 'live') body = liveFeed();
   else if (view === 'analytics') body = analytics();
   else body = knowledge();
   $('#content').innerHTML = body;
@@ -574,6 +581,13 @@ function action(a, v) {
       impactUnit = v;
       go('analytics', 'impact');
       break;
+    case 'live-region':
+      liveRegion = v;
+      render(false);
+      break;
+    case 'live-refresh':
+      loadLive();
+      break;
     case 'reload':
       location.reload();
   }
@@ -697,6 +711,7 @@ async function init() {
     setPeriod('90');
     compute();
     render(false);
+    startLive();
   } catch (e) {
     console.error(e);
     $('#content').innerHTML =

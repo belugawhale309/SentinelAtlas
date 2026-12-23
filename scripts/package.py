@@ -6,7 +6,9 @@ ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "dist" / "SentinelAtlas-Rust.zip"
 INCLUDE = (
     "AGENTS.md", "LICENSE", "data/publishers.txt", "dist/.nojekyll",
-    ".github/workflows/verify.yml", "scripts/check.sh", "scripts/validate.py",
+    ".github/workflows/verify.yml", ".github/workflows/live.yml",
+    "scripts/live.py", "scripts/alert.py", "tests/test_live.py", "dist/live.js",
+    "scripts/check.sh", "scripts/validate.py",
     ".gitignore", "Cargo.lock", "Cargo.toml", "README.md", "scripts/build.sh",
     "scripts/package.py", "src/lib.rs", "src/main.rs", "tests/engine.mjs",
     "dist/analysis.js", "dist/app.css", "dist/app.js", "dist/atlas.wasm",

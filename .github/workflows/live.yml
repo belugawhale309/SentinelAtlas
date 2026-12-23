@@ -1,0 +1,70 @@
+name: Live headlines and alerts
+on:
+  schedule:
+    - cron: '2-59/5 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: live-headlines
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      LIVE_PAGE: https://belugawhale309.github.io/SentinelAtlas/
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Load the previous headlines
+        run: |
+          code=0
+          git ls-remote --exit-code --heads origin live > /dev/null || code=$?
+          if [ "$code" = 0 ]; then
+            git fetch --depth=1 origin live
+            git worktree add -B live "$RUNNER_TEMP/live" FETCH_HEAD
+          elif [ "$code" = 2 ]; then
+            git worktree add --orphan -b live "$RUNNER_TEMP/live"
+          else
+            exit "$code"
+          fi
+      - name: Read public feeds
+        run: python3 scripts/live.py --previous "$RUNNER_TEMP/live/live.json" --output "$RUNNER_TEMP/live/live.json" --alert "$RUNNER_TEMP/alert.md"
+      - name: Alert watchers through a daily issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          [ -s "$RUNNER_TEMP/alert.md" ] || exit 0
+          title="AI attack alerts $(date -u +%F)"
+          gh label create ai-attack-alert --color B60205 --description 'Unverified live headlines' 2>/dev/null || true
+          gh issue list --label ai-attack-alert --state open --json number,title > "$RUNNER_TEMP/issues.json"
+          number=$(jq -r --arg t "$title" '[.[] | select(.title == $t)][0].number // empty' "$RUNNER_TEMP/issues.json")
+          if [ -n "$number" ]; then
+            gh issue comment "$number" --body-file "$RUNNER_TEMP/alert.md"
+          else
+            gh issue create --title "$title" --label ai-attack-alert --body-file "$RUNNER_TEMP/alert.md"
+            for old in $(jq -r '.[] | select(.title | startswith("AI attack alerts ")) | .number' "$RUNNER_TEMP/issues.json"); do
+              gh issue close "$old"
+            done
+          fi
+      - name: Alert the optional team webhook
+        env:
+          ALERT_WEBHOOK_URL: ${{ secrets.ALERT_WEBHOOK_URL }}
+        run: python3 scripts/alert.py "$RUNNER_TEMP/alert.json"
+      - name: Save the headlines
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd "$RUNNER_TEMP/live"
+          git add live.json
+          git diff --cached --quiet && exit 0
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -qm 'Update unverified live headlines'
+          git -c credential.helper='!gh auth git-credential' push origin HEAD:refs/heads/live

@@ -17,7 +17,7 @@ For example, search **ARTEX** on the AI-enabled view and open the knowledge grap
 ## How to interpret the data
 
 - The 23 December 2026 review includes **72 AI-enabled reports** and **8 reports on AI targets**. Each record includes a source URL, a short evidence note and a review date. The app displays the latest review date dynamically. Coverage is selective and time-limited. It does not estimate total global incidence or the current security posture of any organisation.
-- There are no live attack simulations, sample records, generated severity scores or extrapolated victims. Data comes from disclosures, direct research, public authorities and reporting tied to an identified source. Attribution belongs to those publishers. Reporting can be amended or disputed.
+- The reviewed collection has no live attack simulations, sample records, generated severity scores or extrapolated victims. Data comes from disclosures, direct research, public authorities and reporting tied to an identified source. Attribution belongs to those publishers. Reporting can be amended or disputed.
 - The unit is a report about one organisation or one grouped campaign. An unnamed campaign contributes one report even if it describes many devices or targets. Different organisations may separately disclose connected incidents. Countries represent an affected operation or an organisation’s home market. Multi-country and unspecified locations use **Global**. Markers do not geolocate attackers.
 - An **AI-enabled** entry needs explicit evidence of malicious AI use, including voice imitation, AI-assisted impersonation, agent activity or assistance after initial access. An **AI-targeted** entry needs evidence concerning a model, AI deployment, credentials, model data or an AI software component. Records enter only one category.
 - **Compromised** means the source reports unauthorised access, including access during at least one intrusion in a grouped campaign. **Attempted** covers attempts without documented success. **Unclear** leaves access unresolved. **Fraud** captures a transfer of funds without a demonstrated system compromise. **Misuse** records abusive service use without demonstrated intrusion. A relationship alone establishes none of these.
@@ -32,7 +32,7 @@ A prebuilt dashboard is included. Use an HTTP server because browsers restrict W
 python3 -m http.server 8080 --bind 127.0.0.1 --directory dist
 ```
 
-Open [localhost](http://127.0.0.1:8080/). The Rust query engine, application code, fonts, icons, map and data load from the same origin. Search terms remain in the browser. Evidence links open external publishers only when selected. Private entries from earlier versions are excluded from all queries, with a local backup option if present.
+Open [localhost](http://127.0.0.1:8080/). The Rust query engine, application code, fonts, icons, map and reviewed data load from the same origin. The Live tab reads one file from GitHub. Search terms remain in the browser. Evidence links open external publishers only when selected. Private entries from earlier versions are excluded from all queries, with a local backup option if present.
 
 ## Rebuild and test
 
@@ -63,6 +63,15 @@ The CLI defaults to AI-enabled reports across all dates and prints JSON containi
 [AGENTS.md](AGENTS.md) contains the working instructions for Codex. The release archive includes code, data, the reviewed binary and automation. Only the allowlisted files in [scripts/package.py](scripts/package.py) are distributed.
 
 GitHub Actions runs the release checks on main pushes, pull requests, manual dispatch and weekly. The workflow produces a downloadable package. When Pages is configured to use GitHub Actions, successful main builds deploy the static dashboard. The **gh-pages** branch contains a standalone static copy for branch publishing. For branch hosting, choose **Settings → Pages → Deploy from a branch → gh-pages → /(root)**. Only one publishing source should be active. The build does not ingest headlines or infer new incidents.
+
+## Live headlines and alerts
+
+The **Live** tab shows recent headlines that mention AI in connection with an attack. It is separate from the reviewed collection, and its items are **unverified**. They never change the map, counts, analytics or `dist/incidents.json`. A headline becomes a report only through [the review procedure](AGENTS.md).
+
+- [The live workflow](.github/workflows/live.yml) is scheduled every five minutes. GitHub can delay or skip scheduled runs, and publishers decide when their feeds update, so this is near real time at best. Do not use it as the only source for urgent security decisions.
+- [scripts/live.py](scripts/live.py) reads the listed public feeds. Results from the last seven days are stored on the `live` branch, which the dashboard reads from `raw.githubusercontent.com`.
+- New priority headlines open or update one GitHub issue per day, labelled `ai-attack-alert`. To be notified, choose **Watch → Custom → Issues** on this repository.
+- For Slack or Discord alerts, add an incoming webhook address as the Actions secret `ALERT_WEBHOOK_URL`. Never commit that address.
 
 ## Attribution and licence
 
