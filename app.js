@@ -5,6 +5,7 @@ const pages = [
   ['incidents', 'Incidents', 'list-filter'],
   ['analytics', 'Analytics', 'chart-column'],
   ['graph', 'Knowledge graph', 'network'],
+  ['defend', 'Defend', 'shield-check'],
 ];
 const titles = {
   overview: 'AI Attack Tracker',
@@ -12,13 +13,14 @@ const titles = {
   incidents: 'Incident ledger',
   analytics: 'Attack analytics',
   graph: 'Entity explorer',
+  defend: 'Defending against AI-enabled attacks',
 };
 
 function chrome() {
   $('#nav').innerHTML = pages
     .map(
       ([key, name, symbol]) =>
-        `<button ${act('view', key)} ${view === key ? 'aria-current="page"' : ''}>${icon(symbol, 17)}<span>${name}</span></button>`,
+        `<button ${act('view', key)} ${view === key ? 'aria-current="page"' : ''}>${icon(symbol, 17)}<span>${key === 'graph' && window.innerWidth < 570 ? 'Graph' : name}</span></button>`,
     )
     .join('');
   $('#tools').innerHTML =
@@ -28,8 +30,8 @@ function chrome() {
   drawScope();
 }
 function drawScope() {
-  if (view === 'live') {
-    $('#scope').innerHTML = liveHead();
+  if (view === 'live' || view === 'defend') {
+    $('#scope').innerHTML = view === 'live' ? liveHead() : defendHead();
     return;
   }
   const fields = [
@@ -145,6 +147,7 @@ function render(refresh = true, keepInput = false) {
       `<div class="facts"><span><b>${s.orgs}</b> primary ${plural(s.orgs, 'organisation')}</span><span><b>${s.campaigns}</b> ${plural(s.campaigns, 'campaign')}</span><span><b>${s.compromised}</b> compromised</span><span><b>${s.attempted}</b> attempted</span><span><b>${s.unclear}</b> unclear</span>${s.fraud ? `<span><b>${s.fraud}</b> fraud</span>` : ''}${s.misuse ? `<span><b>${s.misuse}</b> misuse</span>` : ''}${btn('sub', 'Show timeline', 'calendar-range', 'timeline', 'text')}</div>` +
       table();
   else if (view === 'live') body = liveFeed();
+  else if (view === 'defend') body = defend();
   else if (view === 'analytics') body = analytics();
   else body = knowledge();
   $('#content').innerHTML = body;
@@ -580,6 +583,10 @@ function action(a, v) {
     case 'impact-unit':
       impactUnit = v;
       go('analytics', 'impact');
+      break;
+    case 'guide-retry':
+      guideError = false;
+      render(false);
       break;
     case 'live-region':
       liveRegion = v;
