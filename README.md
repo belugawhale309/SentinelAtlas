@@ -2,7 +2,7 @@
 
 Explore publicly documented attacks that used AI. The dashboard opens on the last 90 days of the reviewed collection. Switch to **All** for the complete history. Choose **AI-targeted** to study a separate collection of attacks on AI systems. That category carries no implication that the attacker used AI.
 
-[Browse the evidence](dist/incidents.json) · [Download the Rust project](https://github.com/belugawhale309/SentinelAtlas/raw/refs/heads/main/dist/SentinelAtlas-Rust.zip) · [Build history](https://github.com/belugawhale309/SentinelAtlas/actions)
+**[Open the live dashboard](https://belugawhale309.github.io/SentinelAtlas/)** · [Browse the evidence](dist/incidents.json) · [Download the Rust project](https://github.com/belugawhale309/SentinelAtlas/raw/refs/heads/main/dist/SentinelAtlas-Rust.zip) · [Build history](https://github.com/belugawhale309/SentinelAtlas/actions)
 
 ## Investigate an organisation
 
