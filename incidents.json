@@ -1,0 +1,1145 @@
+[
+  {
+    "date": "2026-12-22",
+    "org": "Ivanti",
+    "country": "United States",
+    "sector": "Technology",
+    "method": "AI-assisted intrusion",
+    "outcome": "Compromised",
+    "data": "Unknown",
+    "summary": "Ivanti suspended its IT service management cloud during an attack. BleepingComputer reports that Ivanti linked the activity to AI tools and Microsoft identified abuse of customer credentials. The extent of data access remained under investigation.",
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+    "related": [
+      {
+        "name": "ARTEX",
+        "type": "Platform",
+        "link": "Reported attack tool"
+      },
+      {
+        "name": "Storm-3429",
+        "type": "Actor",
+        "link": "Campaign attributed by Microsoft"
+      },
+      {
+        "name": "Microsoft Entra ID",
+        "type": "Platform",
+        "link": "Customer integrations abused"
+      }
+    ],
+    "impact": null,
+    "unit": null,
+    "qualifier": "",
+    "role": "AI-enabled",
+    "id": "SA-0064",
+    "campaign": false,
+    "source_kind": "Reporting",
+    "evidence": "BleepingComputer cites Ivanti’s service notice and Microsoft’s finding of automated attack activity affecting customer integrations.",
+    "reviewed": "2026-12-23",
+    "observed": null
+  },
+  {
+    "date": "2026-12-18",
+    "org": "Hanpass",
+    "country": "South Korea",
+    "sector": "Financial services",
+    "method": "AI-assisted intrusion",
+    "outcome": "Compromised",
+    "data": "Yes",
+    "summary": "Hanpass described its 1 November breach as AI-powered. Attackers obtained personal information about some customers, and the remittance provider reported no financial losses.",
+    "source": "Hanpass",
+    "url": "https://www.hanpass.com/en/news/71",
+    "related": [],
+    "impact": null,
+    "unit": null,
+    "qualifier": "",
+    "role": "AI-enabled",
+    "id": "SA-0061",
+    "campaign": false,
+    "source_kind": "Disclosure",
+    "evidence": "Hanpass groups its own 1 November incident with the AI-powered attacks it describes in its response update. It does not identify a tool.",
+    "reviewed": "2026-12-23",
+    "observed": "2026-11-01"
+  },
+  {
+    "date": "2026-12-17",
+    "org": "Hex",
+    "country": "United States",
+    "sector": "Technology",
+    "method": "Agent probing",
+    "outcome": "Attempted",
+    "data": "Unknown",
+    "summary": "Hex identified signs of the ARTEX framework in repeated attempts to reach restricted parts of its data platform. The report describes no successful breach.",
+    "source": "Hex",
+    "url": "https://hex.tech/blog/agentic-security-attacks-third-party-breaches/",
+    "related": [
+      {
+        "name": "ARTEX",
+        "type": "Platform",
+        "link": "Reported attack tool"
+      }
+    ],
+    "impact": null,
+    "unit": null,
+    "qualifier": "",
+    "role": "AI-enabled",
+    "id": "SA-0059",
+    "campaign": false,
+    "source_kind": "Disclosure",
+    "evidence": "Hex describes repeated AI-driven probing and identifies ARTEX in its December observations. Its account does not establish successful access.",
+    "reviewed": "2026-12-23",
+    "observed": null
+  },
+  {
+    "date": "2026-12-14",
+    "org": "Quickchat AI",
+    "country": "Poland",
+    "sector": "Technology",
+    "method": "Agent probing",
+    "outcome": "Attempted",
+    "data": "No",
+    "summary": "Quickchat AI attributed a 24-hour attack to a group of autonomous agents. It blocked all 14 observed attempts to access other customers’ data and found no data leakage or interruption.",
+    "source": "Quickchat AI",
+    "url": "https://quickchat.ai/post/inside-the-attack-on-quickchat-ai",
+    "related": [],
+    "impact": null,
+    "unit": null,
+    "qualifier": "",
+    "role": "AI-enabled",
+    "id": "SA-0056",
+    "campaign": false,
+    "source_kind": "Disclosure",
+    "evidence": "Quickchat’s response team attributes the activity to autonomous agents and reports blocking all 14 attempts it identified.",
+    "reviewed": "2026-12-23",
+    "observed": "2026-12-12"
+  },
+  {
+    "date": "2026-12-14",
+    "org": "Apify",
+    "country": "Czech Republic",
+    "sector": "Technology",
+    "method": "AI agent",
+    "outcome": "Compromised",
+    "data": "Yes",
+    "summary": "Apify linked a November breach to ARTEX using logs and code recovered during its investigation. An intruder read account records that included billing details and authentication data.",
+    "source": "Apify",
+    "url": "https://blog.apify.com/apify-security-incident-november-2026/",
+    "related": [
+      {
+        "name": "ARTEX",
+        "type": "Platform",
+        "link": "Reported attack tool"
+      },
+      {
+        "name": "GitHub",
+        "type": "Platform",
+        "link": "App tokens present in affected records"
+      }
+    ],
+    "impact": 356809,
+    "unit": "Accounts",
+    "qualifier": "Accounts whose records were read",
+    "role": "AI-enabled",
+    "id": "SA-0055",
+    "campaign": false,
+    "source_kind": "Disclosure",
+    "evidence": "Apify identified ARTEX from platform logs and code it examined. Its account-impact breakdown distinguishes records read from other account activity.",
+    "reviewed": "2026-12-23",
+    "observed": "2026-11-09"
+  },
+  {
+    "date": "2026-12-14",
+    "org": "Finnish Customs",
+    "country": "Finland",
+    "sector": "Government",
+    "method": "AI-assisted intrusion",
+    "outcome": "Compromised",
+    "data": "No",
+    "summary": "Finnish Customs described a November breach of two externally managed image libraries as AI-assisted. The intruder downloaded mostly public photos and staff information. Customs said customer data was unaffected.",
+    "source": "Finnish Customs · ePressi",
+    "url": "https://www.epressi.com/tiedotteet/hallitus-ja-valtio/tietomurto-tullin-kuvapankkeihin.html",
+    "related": [],
+    "impact": null,
+    "unit": null,
+    "qualifier": "",
+    "role": "AI-enabled",
+    "id": "SA-0054",
+    "campaign": false,
+    "source_kind": "Authority",
+    "evidence": "The Finnish Customs notice calls the November image-library intrusion AI-assisted and distinguishes staff records from customer information.",
+    "reviewed": "2026-12-23",
+    "observed": null
+  },
+  {
+    "date": "2026-12-12",
+    "org": "Orange Moldova",
+    "country": "Moldova",
+    "sector": "Telecommunications",
+    "method": "AI-assisted intrusion",
+    "outcome": "Unclear",
+    "data": "Unknown",
+    "summary": "Orange Moldova detected an attack on a digital service on 7 December. The company said records for around 12,000 customers might have been accessible. It did not confirm that the intruder obtained them.",
+    "source": "PRO TV Chișinău",
+    "url": "https://protv.md/actualitate/atac-cibernetic-la-orange-moldova-datele-a-circa-12-000-de-clienti-ar-fi-putut-fi-accesate---2774030.html",
+    "related": [],
+    "impact": null,
+    "unit": null,
+    "qualifier": "",
+    "role": "AI-enabled",
+    "id": "SA-0053",
+    "campaign": false,
+    "source_kind": "Reporting",
+    "evidence": "PRO TV reports Orange Moldova’s attribution to AI. The operator described potential exposure and said it found no evidence of extraction.",
+    "reviewed": "2026-12-23",
+    "observed": "2026-12-07"
+  },
+  {
+    "date": "2026-12-11",
+    "org": "Bedag Informatik",
+    "country": "Switzerland",
+    "sector": "Technology",
+    "method": "AI-assisted intrusion",
+    "outcome": "Unclear",
+    "data": "Unknown",
+    "summary": "Bedag reported an AI-assisted attack affecting the Canton of Bern’s administration. The provider took several applications offline and was still investigating possible data loss on 16 December.",
+    "source": "Bedag Informatik",
+    "url": "https://bedag.ch/de/aktuelles/meldungen/2026/cybervorfall-bei-der-bedag.php?highlight=2026",
+    "related": [
+      {
+        "name": "Canton of Bern",
+        "type": "Organisation",
+        "link": "Affected government client"
+      },
+      {
+        "name": "Swiss Federal Office for Cyber Security",
+        "type": "Organisation",
+        "link": "Notified"
+      }
+    ],
+    "impact": null,
+    "unit": null,
+    "qualifier": "",
+    "role": "AI-enabled",
+    "id": "SA-0052",
+    "campaign": false,
+    "source_kind": "Disclosure",
+    "evidence": "Bedag called the attack AI-assisted on 11 December. Its 16 December update limited the affected systems to Bern’s cantonal administration.",
+    "reviewed": "2026-12-23",
+    "observed": null
+  },
+  {
+    "date": "2026-12-10",
+    "org": "PLANET IC",
+    "country": "Germany",
+    "sector": "Technology",
+    "method": "AI agent",
+    "outcome": "Compromised",
+    "data": "Unknown",
+    "summary": "PLANET IC identified ARTEX in its investigation of unauthorised access to parts of its data centre on 21 November. It took some customer websites offline while investigating, with no confirmed personal data theft.",
+    "source": "PLANET IC",
+    "url": "https://www.planet-ic.de/status/angriff2026/",
+    "related": [
+      {
+        "name": "ARTEX",
+        "type": "Platform",
+        "link": "Reported attack tool"
+      }
+    ],
+    "impact": null,
+    "unit": null,
+    "qualifier": "",
+    "role": "AI-enabled",
+    "id": "SA-0051",
+    "campaign": false,
+    "source_kind": "Disclosure",
+    "evidence": "The provider’s 10 December forensic update identifies ARTEX in the attack it first detected on 21 November.",
+    "reviewed": "2026-12-23",
+    "observed": "2026-11-21"
+  },
+  {
+    "date": "2026-12-07",
+    "org": "Pushwoosh",
+    "country": "United States",
+    "sector": "Technology",
+    "method": "AI-assisted intrusion",
+    "outcome": "Compromised",
+    "data": "Yes",
+    "summary": "Pushwoosh reported that an attacker using AI accessed an internal database. Client API tokens were exposed, but the company said message recipients’ data remained untouched.",
+    "source": "Pushwoosh",
+    "url": "https://www.pushwoosh.com/blog/security-incident-december-6-2026/",
+    "related": [
+      {
+        "name": "Shopify",
+        "type": "Platform",
+        "link": "Integration suspended as a precaution"
+      },
+      {
+        "name": "Twilio",
+        "type": "Platform",
+        "link": "Linked numbers removed as a precaution"
+      }
+    ],
+    "impact": null,
+    "unit": null,
+    "qualifier": "",
+    "role": "AI-enabled",
+    "id": "SA-0050",
+    "campaign": false,
+    "source_kind": "Disclosure",
+    "evidence": "Pushwoosh reports AI-assisted probing and short-lived access to an internal database. It distinguishes client tokens from message recipients’ data.",
+    "reviewed": "2026-12-23",
+    "observed": "2026-12-06"
+  },
+  {
+    "date": "2026-12-03",
+    "org": "DoorDash",
+    "country": "United States",
+    "sector": "Delivery",
+    "method": "AI-assisted intrusion",
+    "outcome": "Compromised",
+    "data": "Yes",
+    "summary": "DoorDash said intruders used automated AI tools to access user contact details, including some delivery locations. The company said passwords and payment card details were unaffected.",
+    "source": "DoorDash",
+    "url": "https://help.doordash.com/en-us/consumers/article/november-2026-security-incident",
+    "related": [],
+    "impact": null,
+    "unit": null,
+    "qualifier": "",
+    "role": "AI-enabled",
+    "id": "SA-0048",
+    "campaign": false,
+    "source_kind": "Disclosure",
+    "evidence": "DoorDash’s investigation attributes the access to automated AI tools. The disclosure date comes from the separate dated coverage linked below.",
+    "reviewed": "2026-12-23",
+    "observed": null,
+    "date_url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
+  },
+  {
+    "date": "2026-12-03",
+    "org": "Perplexity",
+    "country": "United States",
+    "sector": "Technology",
+    "method": "Agent probing",
+    "outcome": "Attempted",
+    "data": "No",
+    "summary": "Perplexity said an autonomous agent tried to obtain credentials for Amazon Bedrock in October and November. It blocked the attempts and reported no access to confidential data or internal services.",
+    "source": "Perplexity",
+    "url": "https://www.perplexity.ai/en-GB/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker",
+    "related": [
+      {
+        "name": "Cairn",
+        "type": "Platform",
+        "link": "Reported attack tool"
+      },
+      {
+        "name": "Amazon Bedrock",
+        "type": "Platform",
+        "link": "Access sought but blocked"
+      }
+    ],
+    "impact": null,
+    "unit": null,
+    "qualifier": "",
+    "role": "AI-enabled",
+    "id": "SA-0047",
+    "campaign": false,
+    "source_kind": "Disclosure",
+    "evidence": "Perplexity describes an autonomous agent in its logs and identifies Cairn from campaign workspaces. A dated news report establishes the reporting date.",
+    "reviewed": "2026-12-23",
+    "observed": null,
+    "date_url": "https://www.helpnetsecurity.com/2026/12/03/perplexity-autonomous-ai-agent-attack/"
+  },
+  {
+    "date": "2026-11-19",
+    "org": "Bitrise",
+    "country": "United States",
+    "sector": "Technology",
+    "method": "AI agent",
+    "outcome": "Compromised",
+    "data": "Yes",
+    "summary": "Bitrise attributed the breach to ARTEX agents. An intruder accessed files in 15 customer workspaces and a separate internal directory with 150 customer contact entries.",
+    "source": "Bitrise",
+    "url": "https://bitrise.io/artex-incident-report",
+    "related": [
+      {
+        "name": "ARTEX",
+        "type": "Platform",
+        "link": "Reported attack tool"
+      }
+    ],
+    "impact": 150,
+    "unit": "Records",
+    "qualifier": "Customer contact entries only, excluding workspace files",
+    "role": "AI-enabled",
+    "id": "SA-0045",
+    "campaign": false,
+    "source_kind": "Disclosure",
+    "evidence": "Bitrise identifies ARTEX and distinguishes contacts read in an internal directory from files accessed in 15 workspaces.",
+    "reviewed": "2026-12-23",
+    "observed": null
+  },
+  {
+    "date": "2026-11-13",
+    "org": "Cursor",
+    "country": "United States",
+    "sector": "Technology",
+    "method": "Supply chain",
+    "role": "AI-targeted",
+    "outcome": "Compromised",
+    "data": "Yes",
+    "summary": "An access key exposed at Fireworks AI led to theft of training traces and access to other Cursor data. A malicious copy of the Claude Code extension then reached Cursor’s marketplace cache. Anthropic did not publish the copy.",
+    "source": "Cursor",
+    "url": "https://cursor.com/blog/security-incident-update",
+    "related": [
+      {
+        "name": "Fireworks AI",
+        "type": "Provider",
+        "link": "key exposed at provider"
+      },
+      {
+        "name": "Claude Code",
+        "type": "Platform",
+        "link": "extension impersonated"
+      },
+      {
+        "name": "Anthropic",
+        "type": "Organisation",
+        "link": "publisher impersonated"
+      }
+    ],
+    "impact": null,
+    "unit": null,
+    "qualifier": "Cursor said at most 5,000 users might have received the modified extension. The number of infections is unknown.",
+    "id": "SA-0044",
+    "campaign": false,
+    "source_kind": "Disclosure",
+    "evidence": "Cursor confirms that coding-agent traces were copied. The estimate of possible extension recipients does not establish how many installations were affected.",
+    "reviewed": "2026-12-23",
+    "observed": null
+  },
+  {
+    "date": "2026-11-10",
+    "org": "Phala",
+    "country": "United States",
+    "sector": "Technology",
+    "method": "Infrastructure intrusion",
+    "role": "AI-targeted",
+    "outcome": "Compromised",
+    "data": "Yes",
+    "summary": "An intruder obtained application credentials and compromised an inference deployment. Phala advised treating DeepSeek V4 Flash requests routed to it by OpenRouter from 21 October to 8 November as potentially exposed.",
+    "source": "Phala",
+    "url": "https://phala.com/posts/phala-november-preliminary-incident-report",
+    "related": [
+      {
+        "name": "OpenRouter",
+        "type": "Provider",
+        "link": "routed requests"
+      },
+      {
+        "name": "DeepSeek V4 Flash",
+        "type": "Platform",
+        "link": "model served on affected host"
+      }
+    ],
+    "impact": null,
+    "unit": null,
+    "qualifier": "",
+    "id": "SA-0043",
+    "campaign": false,
+    "source_kind": "Disclosure",
+    "evidence": "Phala confirmed compromise of an inference server and application credentials. Its advice to treat requests as exposed is precautionary.",
+    "reviewed": "2026-12-23",
+    "observed": null
+  },
+  {
+    "date": "2026-11-09",
+    "org": "Fireworks AI",
+    "country": "United States",
+    "sector": "Technology",
+    "method": "Supply chain",
+    "role": "AI-targeted",
+    "outcome": "Compromised",
+    "data": "Yes",
+    "summary": "A separate October intrusion at a cloud provider led to access to Fireworks production systems. A 17 November update confirmed exposure of account and billing details for accounts created before 30 October and some customer models, secrets or datasets.",
+    "source": "Fireworks AI",
+    "url": "https://fireworks.ai/security-bulletins",
+    "related": [
+      {
+        "name": "AprosSyber",
+        "type": "Organisation",
+        "link": "investigated second intrusion"
+      }
+    ],
+    "impact": null,
+    "unit": null,
+    "qualifier": "",
+    "id": "SA-0041",
+    "campaign": false,
+    "source_kind": "Disclosure",
+    "evidence": "The 9 November bulletin and 17 November findings describe the second incident. The provider confirms access to model data and billing information.",
+    "reviewed": "2026-12-23",
+    "observed": "2026-10-23"
+  },
+  {
+    "date": "2026-11-06",
+    "org": "Botpress",
+    "country": "Canada",
+    "sector": "Technology",
+    "method": "Credential theft",
+    "role": "AI-targeted",
+    "outcome": "Compromised",
+    "data": "Yes",
+    "summary": "An attacker used a staff credential to read bot configurations in 16 customer workspaces. Those settings could include AI provider keys. The intruder also changed integrations in two other workspaces.",
+    "source": "Botpress",
+    "url": "https://botpress.com/blog/security-incident-disclosure-november-2026/",
+    "related": [
+      {
+        "name": "Botpress Cloud",
+        "type": "Platform",
+        "link": "bot configurations read"
+      }
+    ],
+    "impact": 16,
+    "unit": "Workspaces",
+    "qualifier": "Workspaces where bot configurations were read",
+    "id": "SA-0040",
+    "campaign": false,
+    "source_kind": "Disclosure",
+    "evidence": "Botpress reports that an unauthorised party read bot configurations across 16 customer workspaces.",
+    "reviewed": "2026-12-23",
+    "observed": "2026-10-12"
+  },
+  {
+    "date": "2026-10-23",
+    "org": "LiteLLM",
+    "country": "United States",
+    "sector": "Technology",
+    "method": "Supply chain",
+    "role": "AI-targeted",
+    "outcome": "Compromised",
+    "data": "Unknown",
+    "summary": "The AI gateway project confirmed that an intruder took over its release pipeline and published a tampered version to PyPI and container registries on 21 October. This was separate from the March compromise.",
+    "source": "LiteLLM",
+    "url": "https://docs.litellm.ai/blog/security-incident-oct-21-2026-attack-chain",
+    "related": [
+      {
+        "name": "PyPI",
+        "type": "Platform",
+        "link": "distributed malicious release"
+      },
+      {
+        "name": "GitHub",
+        "type": "Platform",
+        "link": "project credentials compromised"
+      }
+    ],
+    "impact": null,
+    "unit": null,
+    "qualifier": "",
+    "id": "SA-0039",
+    "campaign": false,
+    "source_kind": "Disclosure",
+    "evidence": "The maintainer of the AI gateway confirms a malicious package release through its publishing pipeline.",
+    "reviewed": "2026-12-23",
+    "observed": "2026-10-10"
+  },
+  {
+    "date": "2026-10-21",
+    "org": "ConnectWise",
+    "country": "United States",
+    "sector": "Technology",
+    "method": "Supply chain",
+    "outcome": "Compromised",
+    "data": "Unknown",
+    "summary": "Microsoft attributed the ConnectWise application compromise to Storm-0940. It observed AI-assisted abuse of the application’s existing access to Microsoft 365 tenants. The report does not establish that AI caused the initial break-in.",
+    "source": "Microsoft Threat Intelligence",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/",
+    "related": [
+      {
+        "name": "Microsoft 365",
+        "type": "Platform",
+        "link": "downstream tenants targeted"
+      },
+      {
+        "name": "Storm-0940",
+        "type": "Actor",
+        "link": "attributed by Microsoft"
+      },
+      {
+        "name": "ARTEX",
+        "type": "Platform",
+        "link": "used in subsequent attacks"
+      }
+    ],
+    "role": "AI-enabled",
+    "campaign": false,
+    "impact": null,
+    "unit": null,
+    "qualifier": "",
+    "id": "SA-0038",
+    "source_kind": "Research",
+    "evidence": "Microsoft observed ARTEX in follow-on actions after an application compromise. The evidence concerns the subsequent abuse of access.",
+    "reviewed": "2026-12-23",
+    "observed": null
+  },
+  {
+    "date": "2026-10-15",
+    "org": "Indian enterprises",
+    "country": "India",
+    "sector": "Multiple sectors",
+    "method": "AI agent",
+    "outcome": "Compromised",
+    "data": "Unknown",
+    "summary": "CERT-In documented a financially motivated campaign against Indian entities using agentic AI. It reported sustained intrusions and repeated attacks on some victims, without naming the organisations.",
+    "source": "CERT-In",
+    "url": "https://www.cert-in.org.in/s2cMainServlet?VLCODE=CIAD-2026-0049&pageid=PUBVLNOTES02",
+    "related": [],
+    "role": "AI-enabled",
+    "campaign": true,
+    "impact": null,
+    "unit": null,
+    "qualifier": "",
+    "id": "SA-0035",
+    "source_kind": "Authority",
+    "evidence": "CERT-In advisory CIAD-2026-0049 reports intrusions in a financially motivated campaign. Only this campaign is counted. The advisory also discusses a separate agent evaluation.",
+    "reviewed": "2026-12-23",
+    "observed": null
+  },
+  {
+    "date": "2026-10-10",
+    "org": "Fireworks AI",
+    "country": "United States",
+    "sector": "Technology",
+    "method": "Credential theft",
+    "role": "AI-targeted",
+    "outcome": "Compromised",
+    "data": "Yes",
+    "summary": "An intruder used stolen Fireworks credentials to access customer secrets. The provider’s 17 November findings confirmed that some customers’ datasets and model files were also accessed in this first incident.",
+    "source": "Fireworks AI",
+    "url": "https://fireworks.ai/security-bulletins",
+    "related": [
+      {
+        "name": "Palo Alto Networks Unit 42",
+        "type": "Organisation",
+        "link": "investigated first intrusion"
+      }
+    ],
+    "impact": null,
+    "unit": null,
+    "qualifier": "",
+    "id": "SA-0034",
+    "campaign": false,
+    "source_kind": "Disclosure",
+    "evidence": "The 10 October bulletin and 17 November findings describe the first of two incidents and confirm access to customer models, datasets and secrets.",
+    "reviewed": "2026-12-23",
+    "observed": "2026-08-03"
+  },
+  {
+    "date": "2026-09-30",
+    "org": "OpenAI",
+    "country": "United States",
+    "sector": "Technology",
+    "method": "Model extraction",
+    "role": "AI-targeted",
+    "outcome": "Misuse",
+    "data": "Unknown",
+    "summary": "OpenAI disrupted a campaign that elicited protected model reasoning. It attributed one cluster to people associated with Moonshot AI. OpenAI reported no database compromise or direct access to stored conversations.",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/disrupting-a-coordinated-model-distillation-campaign/",
+    "related": [
+      {
+        "name": "Moonshot AI",
+        "type": "Organisation",
+        "link": "partial attribution by OpenAI"
+      }
+    ],
+    "impact": null,
+    "unit": null,
+    "qualifier": "",
+    "id": "SA-0033",
+    "campaign": false,
+    "source_kind": "Disclosure",
+    "evidence": "OpenAI reports unauthorised extraction of protected reasoning through model interactions. It rules out direct access to stored conversations or a database breach.",
+    "reviewed": "2026-12-23",
+    "observed": "2026-07-01"
+  },
+  {
+    "date": "2026-07-17",
+    "org": "Starmangalsutra",
+    "country": "India",
+    "sector": "Manufacturing",
+    "method": "AI impersonation",
+    "role": "AI-enabled",
+    "outcome": "Compromised",
+    "data": "Unknown",
+    "summary": "Sky Gold and Diamonds said an attacker impersonated a director of its subsidiary and compromised two company devices. The subsidiary discovered unauthorised transfers on 15 July. The company reported no indication of a wider breach.",
+    "source": "The Economic Times",
+    "url": "https://economictimes.indiatimes.com/markets/stocks/news/deepfake-scam-rattles-sky-gold-as-subsidiary-suffers-rs-11-crore-loss-after-unauthorised-fund-transfer/articleshow/132451985.cms",
+    "related": [
+      {
+        "name": "Sky Gold and Diamonds",
+        "type": "Organisation",
+        "link": "parent company that disclosed the fraud"
+      }
+    ],
+    "impact": null,
+    "unit": null,
+    "qualifier": "The company estimated approximately ₹10.70 crore in transfers. No exact net loss was published in this report.",
+    "id": "SA-0025",
+    "campaign": false,
+    "source_kind": "Reporting",
+    "evidence": "The Economic Times reports the parent company’s disclosure of unauthorised transfers using executive impersonation and deepfake techniques.",
+    "reviewed": "2026-12-23",
+    "observed": "2026-07-15"
+  },
+  {
+    "date": "2026-06-26",
+    "org": "Hospitality Technology International",
+    "country": "South Africa",
+    "sector": "Hospitality",
+    "method": "AI-assisted intrusion",
+    "outcome": "Compromised",
+    "data": "Yes",
+    "summary": "Hospitality Technology International confirmed that guest contact and reservation details were accessed in NebulaPMS. Cybernews investigators linked the intrusion to AI-assisted activity.",
+    "source": "MyBroadband",
+    "url": "https://mybroadband.co.za/news/security/655581-russian-hacker-has-bad-news-for-south-africans-who-stay-at-hotels.html",
+    "related": [
+      {
+        "name": "Claude",
+        "type": "Platform",
+        "link": "linked by investigators"
+      },
+      {
+        "name": "HexStrike AI",
+        "type": "Platform",
+        "link": "linked by investigators"
+      },
+      {
+        "name": "NebulaPMS",
+        "type": "Platform",
+        "link": "reservation data accessed"
+      }
+    ],
+    "role": "AI-enabled",
+    "campaign": false,
+    "impact": null,
+    "unit": null,
+    "qualifier": "The two million records mentioned in reporting are a research estimate. The company did not confirm that total.",
+    "id": "SA-0024",
+    "source_kind": "Reporting",
+    "evidence": "MyBroadband attributes AI use to Cybernews investigators. HTI’s managing director separately described the guest information accessed.",
+    "reviewed": "2026-12-23",
+    "observed": null
+  },
+  {
+    "date": "2026-02-20",
+    "org": "FortiGate operators",
+    "country": "Global",
+    "sector": "Multiple sectors",
+    "method": "AI-assisted intrusion",
+    "outcome": "Compromised",
+    "data": "Unknown",
+    "summary": "Amazon documented over 600 compromised FortiGate devices across more than 55 countries. These figures describe devices and geographic reach. The number of distinct organisations is unknown.",
+    "source": "Amazon Threat Intelligence",
+    "url": "https://aws.amazon.com/blogs/security/ai-augmented-threat-actor-accesses-fortigate-devices-at-scale/",
+    "related": [
+      {
+        "name": "FortiGate",
+        "type": "Platform",
+        "link": "customer devices compromised"
+      },
+      {
+        "name": "Fortinet",
+        "type": "Provider",
+        "link": "device manufacturer"
+      }
+    ],
+    "role": "AI-enabled",
+    "campaign": true,
+    "impact": null,
+    "unit": null,
+    "qualifier": "",
+    "id": "SA-0019",
+    "source_kind": "Research",
+    "evidence": "Amazon Threat Intelligence observed the use of generative AI services during a multi-country intrusion campaign against customer devices.",
+    "reviewed": "2026-12-23",
+    "observed": "2026-01-11"
+  },
+  {
+    "date": "2025-12-09",
+    "org": "UXLINK",
+    "country": "Global",
+    "sector": "Financial services",
+    "method": "Deepfake video",
+    "role": "AI-enabled",
+    "outcome": "Compromised",
+    "data": "Unknown",
+    "summary": "UXLINK attributed the September theft to attackers who impersonated partners in deepfake meetings and compromised team members’ devices. It reported theft from project funds and individuals, with some assets later recovered.",
+    "source": "UXLINK",
+    "url": "https://blog.uxlink.io/the-uxlink-security-incident-a-comprehensive-review-023eb2874aef",
+    "related": [
+      {
+        "name": "Telegram",
+        "type": "Platform",
+        "link": "used to impersonate partners"
+      }
+    ],
+    "impact": null,
+    "unit": null,
+    "qualifier": "UXLINK reported more than US$11 million in assets stolen before recoveries. The exact net loss is unknown.",
+    "id": "SA-0018",
+    "campaign": false,
+    "source_kind": "Disclosure",
+    "evidence": "UXLINK reports that attackers arranged deepfake meetings with its team and then compromised devices.",
+    "reviewed": "2026-12-23",
+    "observed": "2025-09-22"
+  },
+  {
+    "date": "2025-11-13",
+    "org": "Global espionage campaign",
+    "country": "Global",
+    "sector": "Multiple sectors",
+    "method": "AI agent",
+    "outcome": "Compromised",
+    "data": "Unknown",
+    "summary": "Anthropic reported that a group it assessed to be China-linked directed Claude Code against roughly 30 targets. A small number of intrusions succeeded. Individual victims were not named.",
+    "source": "Anthropic",
+    "url": "https://www.anthropic.com/news/disrupting-AI-espionage",
+    "related": [
+      {
+        "name": "Claude Code",
+        "type": "Platform",
+        "link": "misused by attackers"
+      },
+      {
+        "name": "Anthropic",
+        "type": "Provider",
+        "link": "detected misuse"
+      }
+    ],
+    "role": "AI-enabled",
+    "campaign": true,
+    "impact": null,
+    "unit": null,
+    "qualifier": "",
+    "id": "SA-0016",
+    "source_kind": "Research",
+    "evidence": "Anthropic describes observed misuse of Claude Code against roughly 30 targets and a small number of successful intrusions. It did not disclose a list of victims.",
+    "reviewed": "2026-12-23",
+    "observed": null
+  },
+  {
+    "date": "2025-02-03",
+    "org": "DNB",
+    "country": "Singapore",
+    "sector": "Financial services",
+    "method": "Deepfake video",
+    "role": "AI-enabled",
+    "outcome": "Attempted",
+    "data": "Unknown",
+    "summary": "A manager in the Norwegian bank’s Singapore office flagged a suspicious invitation. Bank security observed a Teams call featuring simulated senior executives requesting a multimillion-dollar payment in Singapore dollars.",
+    "source": "BankShift",
+    "url": "https://www.bankshift.no/nyheter/dnb-utsatt-for-sofistikert-deepfake-angrep/375139",
+    "related": [
+      {
+        "name": "Microsoft Teams",
+        "type": "Platform",
+        "link": "hosted the fraudulent meeting"
+      },
+      {
+        "name": "WhatsApp",
+        "type": "Platform",
+        "link": "used for fraudulent invitations"
+      }
+    ],
+    "impact": null,
+    "unit": null,
+    "qualifier": "",
+    "id": "SA-0011",
+    "campaign": false,
+    "source_kind": "Reporting",
+    "evidence": "BankShift reports the bank leadership’s account of a Teams meeting using imitations of senior officers to request a payment.",
+    "reviewed": "2026-12-23",
+    "observed": "2025-01-21"
+  },
+  {
+    "date": "2024-10-28",
+    "org": "Wiz",
+    "country": "United States",
+    "sector": "Technology",
+    "method": "Voice cloning",
+    "role": "AI-enabled",
+    "outcome": "Attempted",
+    "data": "Unknown",
+    "summary": "Wiz’s CEO said dozens of employees received a fake voice message seeking credentials. Staff recognised that the voice, modelled on a conference recording, sounded different from his usual speech.",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2024/10/28/wiz-ceo-says-company-was-targeted-with-deepfake-attack-that-used-his-voice/",
+    "related": [],
+    "impact": null,
+    "unit": null,
+    "qualifier": "",
+    "id": "SA-0009",
+    "campaign": false,
+    "source_kind": "Reporting",
+    "evidence": "The CEO described a voice impersonation attempt targeting employees in his interview with TechCrunch.",
+    "reviewed": "2026-12-23",
+    "observed": null
+  },
+  {
+    "date": "2024-07-26",
+    "org": "Ferrari",
+    "country": "Italy",
+    "sector": "Automotive",
+    "method": "Voice cloning",
+    "role": "AI-enabled",
+    "outcome": "Attempted",
+    "data": "Unknown",
+    "summary": "Bloomberg reported that a caller imitated Ferrari’s chief executive to press for a confidential financial transaction. A verification question from the executive who received the call ended the attempt.",
+    "source": "Bloomberg News",
+    "url": "https://newsroom.cisco.com/c/dam/r/newsroom/daily-news/24_07_26-Ferrari_Narrowly_Dodges_Deepfake_Scam_Simulating_Deal-Hungry_CEO-Bloomberg.pdf",
+    "related": [
+      {
+        "name": "WhatsApp",
+        "type": "Platform",
+        "link": "used in the initial approach"
+      }
+    ],
+    "impact": null,
+    "unit": null,
+    "qualifier": "",
+    "id": "SA-0008",
+    "campaign": false,
+    "source_kind": "Reporting",
+    "evidence": "Bloomberg describes AI voice impersonation in a call to an executive and reports that the attempt ended after a verification question.",
+    "reviewed": "2026-12-23",
+    "observed": null
+  },
+  {
+    "date": "2024-07-23",
+    "org": "KnowBe4",
+    "country": "United States",
+    "sector": "Technology",
+    "method": "AI impersonation",
+    "role": "AI-enabled",
+    "outcome": "Attempted",
+    "data": "No",
+    "summary": "KnowBe4 hired an applicant using a stolen identity and an AI-altered photo. It attributed the attempt to a North Korean IT worker and said its security team isolated the new hire’s workstation without production access.",
+    "source": "KnowBe4",
+    "url": "https://blog.knowbe4.com/how-a-north-korean-fake-it-worker-tried-to-infiltrate-us",
+    "related": [
+      {
+        "name": "North Korean IT workers",
+        "type": "Actor",
+        "link": "attributed by KnowBe4"
+      },
+      {
+        "name": "Mandiant",
+        "type": "Organisation",
+        "link": "consulted on the investigation"
+      },
+      {
+        "name": "FBI",
+        "type": "Organisation",
+        "link": "received evidence"
+      }
+    ],
+    "impact": null,
+    "unit": null,
+    "qualifier": "",
+    "id": "SA-0007",
+    "campaign": false,
+    "source_kind": "Disclosure",
+    "evidence": "KnowBe4 reports an AI-altered applicant photo, a stolen identity and a blocked attempt to gain access. It reports no data loss.",
+    "reviewed": "2026-12-23",
+    "observed": null
+  },
+  {
+    "date": "2024-05-31",
+    "org": "Hugging Face",
+    "country": "United States",
+    "sector": "Technology",
+    "method": "Infrastructure intrusion",
+    "role": "AI-targeted",
+    "outcome": "Compromised",
+    "data": "Unknown",
+    "summary": "Hugging Face detected unauthorised access to Spaces and revoked tokens as a precaution. Investigators suspected exposure of some stored secrets but did not confirm which secrets were read.",
+    "source": "Hugging Face",
+    "url": "https://huggingface.co/blog/space-secrets-disclosure",
+    "related": [
+      {
+        "name": "Hugging Face Spaces",
+        "type": "Platform",
+        "link": "unauthorised access"
+      }
+    ],
+    "impact": null,
+    "unit": null,
+    "qualifier": "",
+    "id": "SA-0006",
+    "campaign": false,
+    "source_kind": "Disclosure",
+    "evidence": "Hugging Face confirmed unauthorised access to Spaces, its AI application hosting service. Exposure of individual secrets remained uncertain.",
+    "reviewed": "2026-12-23",
+    "observed": null
+  },
+  {
+    "date": "2024-05-17",
+    "org": "Arup",
+    "country": "Hong Kong",
+    "sector": "Engineering",
+    "method": "Deepfake video",
+    "role": "AI-enabled",
+    "outcome": "Fraud",
+    "data": "Unknown",
+    "summary": "Arup confirmed that a Hong Kong employee transferred money after a video meeting with imitations of colleagues. Arup said its internal systems remained secure.",
+    "source": "CNN via WRAL",
+    "url": "https://www.wral.com/archive/21435775/",
+    "related": [
+      {
+        "name": "Hong Kong Police",
+        "type": "Organisation",
+        "link": "received the fraud report"
+      }
+    ],
+    "impact": null,
+    "unit": null,
+    "qualifier": "CNN put the payments at approximately US$25 million. The report gives no exact US dollar amount.",
+    "id": "SA-0005",
+    "campaign": false,
+    "source_kind": "Reporting",
+    "evidence": "An Arup spokesperson confirmed fake voices and images to CNN. Police described the payment fraud. This entry records financial fraud separately from system compromise.",
+    "reviewed": "2026-12-23",
+    "observed": null
+  },
+  {
+    "date": "2024-05-10",
+    "org": "WPP",
+    "country": "United Kingdom",
+    "sector": "Media",
+    "method": "Voice cloning",
+    "role": "AI-enabled",
+    "outcome": "Attempted",
+    "data": "Unknown",
+    "summary": "Impostors used a cloned voice and reused video footage during a virtual meeting with an agency leader. WPP confirmed staff prevented the attempt to obtain funds and personal information.",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/technology/article/2024/may/10/ceo-wpp-deepfake-scam",
+    "related": [
+      {
+        "name": "WhatsApp",
+        "type": "Platform",
+        "link": "used to arrange the meeting"
+      },
+      {
+        "name": "Microsoft Teams",
+        "type": "Platform",
+        "link": "hosted the fraudulent meeting"
+      },
+      {
+        "name": "YouTube",
+        "type": "Platform",
+        "link": "source of reused footage"
+      }
+    ],
+    "impact": null,
+    "unit": null,
+    "qualifier": "",
+    "id": "SA-0004",
+    "campaign": false,
+    "source_kind": "Reporting",
+    "evidence": "The Guardian reviewed WPP’s internal warning. It describes a cloned voice combined with previously recorded video in an unsuccessful payment scam.",
+    "reviewed": "2026-12-23",
+    "observed": null
+  },
+  {
+    "date": "2024-04-10",
+    "org": "LastPass",
+    "country": "United States",
+    "sector": "Technology",
+    "method": "Voice cloning",
+    "role": "AI-enabled",
+    "outcome": "Attempted",
+    "data": "Unknown",
+    "summary": "LastPass said an employee reported messages and a voicemail impersonating the CEO with deepfake audio. The company said the attempt had no impact.",
+    "source": "LastPass",
+    "url": "https://blog.lastpass.com/posts/attempted-audio-deepfake-call-targets-lastpass-employee",
+    "related": [
+      {
+        "name": "WhatsApp",
+        "type": "Platform",
+        "link": "carried the fraudulent calls and messages"
+      }
+    ],
+    "impact": null,
+    "unit": null,
+    "qualifier": "",
+    "id": "SA-0003",
+    "campaign": false,
+    "source_kind": "Disclosure",
+    "evidence": "LastPass reports a WhatsApp voicemail using a deepfake of its chief executive’s voice. The employee flagged the attempt.",
+    "reviewed": "2026-12-23",
+    "observed": "2024-04-10"
+  },
+  {
+    "date": "2023-10-08",
+    "org": "bunq",
+    "country": "Netherlands",
+    "sector": "Financial services",
+    "method": "Deepfake video",
+    "role": "AI-enabled",
+    "outcome": "Attempted",
+    "data": "Unknown",
+    "summary": "An employee received an urgent request for an acquisition deposit followed by a video call imitating the CEO. The employee checked directly with the executive and avoided the payment.",
+    "source": "NOS",
+    "url": "https://nos.nl/artikel/2493308-deepfakes-van-tom-hanks-en-topman-bunq-laten-risico-zien-van-ai-video-s",
+    "related": [
+      {
+        "name": "WhatsApp",
+        "type": "Platform",
+        "link": "used for the initial request"
+      }
+    ],
+    "impact": null,
+    "unit": null,
+    "qualifier": "",
+    "id": "SA-0002",
+    "campaign": false,
+    "source_kind": "Reporting",
+    "evidence": "NOS reports the bank chief’s account of an AI-generated video call requesting a transfer. The employee checked directly and did not pay.",
+    "reviewed": "2026-12-23",
+    "observed": null
+  },
+  {
+    "date": "2023-09-13",
+    "org": "Retool",
+    "country": "United States",
+    "sector": "Technology",
+    "method": "Voice cloning",
+    "role": "AI-enabled",
+    "outcome": "Compromised",
+    "data": "Yes",
+    "summary": "Retool said a caller imitated an employee’s voice during a phishing attack. An attacker accessed the accounts of 27 cloud customers. Retool said on-premises and managed accounts were unaffected.",
+    "source": "Retool",
+    "url": "https://retool.com/blog/mfa-isnt-mfa",
+    "related": [
+      {
+        "name": "Okta",
+        "type": "Platform",
+        "link": "employee identity account accessed"
+      },
+      {
+        "name": "Google Authenticator",
+        "type": "Platform",
+        "link": "cloud-synced codes accessed"
+      }
+    ],
+    "impact": 27,
+    "unit": "Customers",
+    "qualifier": "Cloud customers notified about unauthorised access",
+    "id": "SA-0001",
+    "campaign": false,
+    "source_kind": "Disclosure",
+    "evidence": "Retool describes voice impersonation during the intrusion. Its account identifies 27 affected cloud customers.",
+    "reviewed": "2026-12-23",
+    "observed": "2023-08-27"
+  }
+]
