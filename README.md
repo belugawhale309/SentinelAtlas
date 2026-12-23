@@ -16,7 +16,7 @@ For example, search **ARTEX** on the AI-enabled view and open the knowledge grap
 
 ## How to interpret the data
 
-- The initial 23 December 2026 review includes **29 AI-enabled reports** and **8 reports on AI targets**. Each record includes a source URL, a short evidence note and a review date. The app displays the latest review date dynamically. Coverage is selective and time-limited. It does not estimate total global incidence or the current security posture of any organisation.
+- The 23 December 2026 review includes **72 AI-enabled reports** and **8 reports on AI targets**. Each record includes a source URL, a short evidence note and a review date. The app displays the latest review date dynamically. Coverage is selective and time-limited. It does not estimate total global incidence or the current security posture of any organisation.
 - There are no live attack simulations, sample records, generated severity scores or extrapolated victims. Data comes from disclosures, direct research, public authorities and reporting tied to an identified source. Attribution belongs to those publishers. Reporting can be amended or disputed.
 - The unit is a report about one organisation or one grouped campaign. An unnamed campaign contributes one report even if it describes many devices or targets. Different organisations may separately disclose connected incidents. Countries represent an affected operation or an organisation’s home market. Multi-country and unspecified locations use **Global**. Markers do not geolocate attackers.
 - An **AI-enabled** entry needs explicit evidence of malicious AI use, including voice imitation, AI-assisted impersonation, agent activity or assistance after initial access. An **AI-targeted** entry needs evidence concerning a model, AI deployment, credentials, model data or an AI software component. Records enter only one category.
@@ -66,4 +66,4 @@ GitHub Actions runs the release checks on main pushes, pull requests, manual dis
 
 ## Attribution and licence
 
-The tracker was inspired by [Nigel Walsh’s cyber tracker](https://nigelwalsh.com/cyber). Sentinel Atlas uses its own interface, code and incident summaries. See [LICENSE](LICENSE) for GPLv3 and [asset notices](dist/assets/notices.txt) for map, font and icon licences. Linked publications retain their own rights.
+The tracker was inspired by [Nigel Walsh’s cyber tracker](https://nigelwalsh.com/cyber). Frank Ully’s [AI hacking incidents timeline](https://www.ully.com/en/ai-hacking-incidents/) (CC BY 4.0) helped locate candidate reports, each checked against the linked source. Sentinel Atlas uses its own interface, code and incident summaries. See [LICENSE](LICENSE) for GPLv3 and [asset notices](dist/assets/notices.txt) for map, font and icon licences. Linked publications retain their own rights.

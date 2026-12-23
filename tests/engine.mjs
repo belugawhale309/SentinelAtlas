@@ -208,3 +208,16 @@ test('charts and graph render all reviewed scopes at mobile and desktop widths',
     }
   }
 });
+
+test('the collection covers each region', () => {
+  const { countries } = query({ role: 'AI-enabled' });
+  const regions = {
+    Europe: ['Belgium', 'Czech Republic', 'Finland', 'France', 'Germany', 'Netherlands', 'Spain'],
+    'United Kingdom': ['United Kingdom'],
+    Asia: ['Bangladesh', 'India', 'Indonesia', 'Japan', 'Singapore', 'South Korea', 'Taiwan'],
+    Africa: ['Kenya', 'South Africa'],
+    'Latin America': ['Argentina', 'Brazil', 'Mexico'],
+  };
+  for (const [region, names] of Object.entries(regions))
+    assert.ok(names.some((name) => countries[name]?.count > 0), `${region} has no report`);
+});
