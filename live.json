@@ -1,6 +1,17 @@
 {
- "checked": "2026-12-24T05:30:37Z",
+ "checked": "2026-12-24T06:24:06Z",
  "items": [
+  {
+   "id": "24c79b406697208f",
+   "title": "Cybercriminals find new ways to weaponize AI in Android malware",
+   "url": "https://www.helpnetsecurity.com/2026/12/24/zscaler-ai-powered-android-malware-report/",
+   "source": "Help Net Security",
+   "published": "2026-12-24T06:00:09Z",
+   "seen": "2026-12-24T06:24:06Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
   {
    "id": "24fda12c3c3d5b68",
    "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
