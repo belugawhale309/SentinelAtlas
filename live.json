@@ -1,6 +1,28 @@
 {
- "checked": "2026-12-24T16:25:37Z",
+ "checked": "2026-12-24T17:15:06Z",
  "items": [
+  {
+   "id": "8f4a60ea774d27e1",
+   "title": "How Hackers Are Stealing Your Deepest Secrets and AI is Helping",
+   "url": "https://databreaches.net/2026/12/24/how-hackers-are-stealing-your-deepest-secrets-and-ai-is-helping/",
+   "source": "DataBreaches.net",
+   "published": "2026-12-24T16:49:14Z",
+   "seen": "2026-12-24T17:15:06Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "3e47a992dd0eabe5",
+   "title": "Singapore Health Group Investigates Cyberattack",
+   "url": "https://databreaches.net/2026/12/24/singapore-health-group-investigates-cyberattack/",
+   "source": "DataBreaches.net",
+   "published": "2026-12-24T16:30:18Z",
+   "seen": "2026-12-24T17:15:06Z",
+   "country": "Singapore",
+   "region": "Asia-Pacific",
+   "priority": false
+  },
   {
    "id": "7674c36a3ce3926d",
    "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
@@ -30,6 +52,61 @@
    "source": "Help Net Security",
    "published": "2026-12-24T06:00:09Z",
    "seen": "2026-12-24T06:24:06Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "f67175d0844ff83e",
+   "title": "Singapore health minister suspects AI behind data breach at NHG Health",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-24-nhg-health-singapur-umfrage-app-ki",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-23T23:00:00Z",
+   "seen": "2026-12-24T17:15:06Z",
+   "country": "Singapore",
+   "region": "Asia-Pacific",
+   "priority": true
+  },
+  {
+   "id": "99ee843bf0763f01",
+   "title": "Operator, likely directing AI agents, steals the credentials of an entire company domain",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-22-hunters-ledger-nemesiis-ki-agenten-domaene",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-23T23:00:00Z",
+   "seen": "2026-12-24T17:15:06Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "7304ef84a7a85c6c",
+   "title": "Greek payments processor DIAS reports data leak after attack using AI tools",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-24-dias-griechenland-zahlungsverkehr-ki",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-23T23:00:00Z",
+   "seen": "2026-12-24T17:15:06Z",
+   "country": "Greece",
+   "region": "Europe",
+   "priority": true
+  },
+  {
+   "id": "3399941dcb948afb",
+   "title": "PaperCut warns of ongoing AI-generated attacks on servers running its print software",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-24-papercut-zero-days-ki-generierte-angriffe",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-23T23:00:00Z",
+   "seen": "2026-12-24T17:15:06Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "057fc126e051a55c",
+   "title": "Attacker running AI agents takes control of a victim’s internal AI agent (ARTEX)",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-24-paul-newton-artex-operator-ki-agent-des-opfers",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-23T23:00:00Z",
+   "seen": "2026-12-24T17:15:06Z",
    "country": "Unspecified",
    "region": "Unspecified",
    "priority": true
@@ -1059,7 +1136,7 @@
   },
   {
    "name": "The Register",
-   "ok": true
+   "ok": false
   },
   {
    "name": "Securelist",
