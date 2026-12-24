@@ -1,5 +1,63 @@
 [
   {
+    "date": "2026-12-23",
+    "org": "Russian online services provider and partners",
+    "country": "Russia",
+    "sector": "Technology",
+    "method": "AI-assisted intrusion",
+    "outcome": "Compromised",
+    "data": "Unknown",
+    "summary": "Investigators found that an intruder used ARTEX after entering an online services company, then manipulated a corporate AI agent to gain access to internal accounts and some connected partner systems.",
+    "source": "SecPost",
+    "url": "https://secpost.ru/ii-agent-obmanul-korporativnogo-ii-agenta-i-poluchil-dostup-k-sistemam-kompanij-partnyorov",
+    "related": [
+      {
+        "name": "ARTEX",
+        "type": "Platform",
+        "link": "Used after initial access"
+      }
+    ],
+    "evidence": "SecPost directly attributes the findings to RED Security SOC, which investigated the incident. The investigators reported successful access and did not identify the affected companies or establish broader customer data exposure.",
+    "impact": null,
+    "unit": null,
+    "qualifier": "",
+    "role": "AI-enabled",
+    "id": "SA-0108",
+    "campaign": true,
+    "source_kind": "Reporting",
+    "reviewed": "2026-12-24",
+    "observed": null
+  },
+  {
+    "date": "2026-12-23",
+    "org": "Philippine deepfake impersonation scam",
+    "country": "Philippines",
+    "sector": "Consumers",
+    "method": "Deepfake video",
+    "outcome": "Attempted",
+    "data": "Unknown",
+    "summary": "Scammers used a deepfake video call to impersonate a woman and ask a friend for an emergency loan. They also reportedly used cloned voice messages to contact others under the pretext of offering government aid.",
+    "source": "Philippine News Agency",
+    "url": "https://www.pna.gov.ph/article/pnp-seeks-intensified-info-drive-after-viral-deepfake-scam",
+    "related": [
+      {
+        "name": "Department of Social Welfare and Development",
+        "type": "Organisation",
+        "link": "Assistance programme cited as a pretext"
+      }
+    ],
+    "evidence": "The Philippine News Agency documents the call alongside the national police chief’s response. The woman was next to the recipient during the call. The reporting does not establish a payment, successful collection of personal information or a breach of the agency.",
+    "impact": null,
+    "unit": null,
+    "qualifier": "",
+    "role": "AI-enabled",
+    "id": "SA-0109",
+    "campaign": true,
+    "source_kind": "Reporting",
+    "reviewed": "2026-12-24",
+    "observed": null
+  },
+  {
     "date": "2026-12-22",
     "org": "Ivanti",
     "country": "United States",
