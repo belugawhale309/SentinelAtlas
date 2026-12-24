@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-24T21:35:51Z",
+ "checked": "2026-12-24T22:17:36Z",
  "items": [
   {
    "id": "8f4a60ea774d27e1",
@@ -1089,17 +1089,6 @@
    "country": "Unspecified",
    "region": "Unspecified",
    "priority": true
-  },
-  {
-   "id": "1ed22a78dd6d1e72",
-   "title": "Spyware maker vibe coded a zero-click exploit in WeChat",
-   "url": "https://www.theregister.com/research/2026/12/17/spyware-maker-vibe-coded-a-zero-click-exploit-in-wechat/5317501",
-   "source": "The Register",
-   "published": "2026-12-17T22:02:00Z",
-   "seen": "2026-12-23T16:40:18Z",
-   "country": "Unspecified",
-   "region": "Unspecified",
-   "priority": false
   }
  ],
  "sources": [
