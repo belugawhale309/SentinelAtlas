@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-24T13:58:13Z",
+ "checked": "2026-12-24T14:49:55Z",
  "items": [
   {
    "id": "36c2ddd650679d7a",
@@ -1033,17 +1033,6 @@
    "seen": "2026-12-23T16:40:18Z",
    "country": "United States",
    "region": "North America",
-   "priority": true
-  },
-  {
-   "id": "f24d849116e4b71a",
-   "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
-   "url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
-   "source": "The Hacker News",
-   "published": "2026-12-17T14:24:20Z",
-   "seen": "2026-12-23T16:40:18Z",
-   "country": "Unspecified",
-   "region": "Unspecified",
    "priority": true
   }
  ],
