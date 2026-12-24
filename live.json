@@ -1,6 +1,17 @@
 {
- "checked": "2026-12-24T15:34:52Z",
+ "checked": "2026-12-24T16:25:37Z",
  "items": [
+  {
+   "id": "7674c36a3ce3926d",
+   "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+   "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+   "source": "The Hacker News",
+   "published": "2026-12-24T16:02:30Z",
+   "seen": "2026-12-24T16:25:37Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
   {
    "id": "36c2ddd650679d7a",
    "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
