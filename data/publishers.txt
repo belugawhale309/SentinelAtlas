@@ -35,6 +35,7 @@ phala.com
 protv.md
 quickchat.ai
 retool.com
+secpost.ru
 securelist.com
 socradar.io
 spycloud.com
@@ -67,6 +68,7 @@ www.lupovis.io
 www.microsoft.com
 www.perplexity.ai
 www.planet-ic.de
+www.pna.gov.ph
 www.police.gov.sg
 www.pushwoosh.com
 www.straiker.ai

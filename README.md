@@ -28,7 +28,7 @@ Confidence here is a judgement about each part of the project, with its reason. 
 |---|---|---|
 | Reports match their cited sources | **High** | Each source is reviewed before entry. Automated checks cover dates, IDs, links and required fields. |
 | Counts, filters and charts match the dataset | **High** | Native and WebAssembly tests run on every change. |
-| An incident took place as described | **Medium to high** | Of the 80 reports, 34 are disclosures by the affected organisation, 16 are direct research, 5 come from authorities and 25 are attributed reporting. |
+| An incident took place as described | **Medium to high** | Of the 82 reports, 34 are disclosures by the affected organisation, 16 are direct research, 5 come from authorities and 27 are attributed reporting. |
 | AI was used in the attack | **Medium** | Many claims come from victims or investigators and cannot be checked independently. Some are disputed. |
 | Global coverage | **Low** | The collection is selective. A country with few or no reports is not necessarily safer. |
 | Live headlines | **Low** | Matched automatically and not reviewed. Some may be wrong or unrelated to AI attacks. |
@@ -38,7 +38,7 @@ Confidence here is a judgement about each part of the project, with its reason. 
 **Checks on 23 December 2026**
 
 - The public site opened without signing in and showed no browser errors.
-- 74 of the 80 source links opened in an automated check. The other 6 publishers refused automated access (HTTP 403), so open those in a browser. This check tested access only. It did not re-read every article.
+- On 23 December 2026, 74 of the then-current 80 source links opened in an automated check. The other 6 publishers refused automated access (HTTP 403), so open those in a browser. This check tested access only. It did not re-read every article.
 - The page header and layout fitted at 26 widths from 320 to 1920 pixels.
 - Release checks passed: data validation, Rust and WebAssembly tests, and offline tests of the live feed.
 
@@ -54,7 +54,7 @@ For example, search **ARTEX** on the AI-enabled view and open the knowledge grap
 
 ## How to interpret the data
 
-- The 23 December 2026 review includes **72 AI-enabled reports** and **8 reports on AI targets**. Each record includes a source URL, a short evidence note and a review date. The app displays the latest review date dynamically. Coverage is selective and time-limited. It does not estimate total global incidence or the current security posture of any organisation.
+- The 24 December 2026 release includes **74 AI-enabled reports** and **8 reports on AI targets**. Each record includes a source URL, a short evidence note and a review date. The app displays the latest review date dynamically. Coverage is selective and time-limited. It does not estimate total global incidence or the current security posture of any organisation.
 - The reviewed collection has no live attack simulations, sample records, generated severity scores or extrapolated victims. Data comes from disclosures, direct research, public authorities and reporting tied to an identified source. Attribution belongs to those publishers. Reporting can be amended or disputed.
 - The unit is a report about one organisation or one grouped campaign. An unnamed campaign contributes one report even if it describes many devices or targets. Different organisations may separately disclose connected incidents. Countries represent an affected operation or an organisation’s home market. Multi-country and unspecified locations use **Global**. Markers do not geolocate attackers.
 - An **AI-enabled** entry needs explicit evidence of malicious AI use, including voice imitation, AI-assisted impersonation, agent activity or assistance after initial access. An **AI-targeted** entry needs evidence concerning a model, AI deployment, credentials, model data or an AI software component. Records enter only one category.
