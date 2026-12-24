@@ -2869,3 +2869,6 @@ div.source-row {
     display: none;
   }
 }
+.guide table:has(th:nth-child(6)) {
+  min-width: 1080px;
+}
