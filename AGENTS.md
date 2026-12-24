@@ -14,7 +14,7 @@ Maintain a defensive, evidence-backed public register of AI attacks. Keep the Ru
 
 ## Defence guide
 
-Keep dist/defence-guide.md vendor-neutral. Do not add victims, products, match strings, thresholds, indicators or known gaps in detections.
+Keep dist/defence-guide.md vendor-neutral. Attack frameworks may be named. Do not add victims, commercial products, match strings, thresholds, indicators or known gaps in detections.
 
 ## Live headlines
 

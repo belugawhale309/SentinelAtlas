@@ -104,7 +104,7 @@ GitHub Actions runs the release checks on main pushes, pull requests, manual dis
 
 ## Defence guide
 
-The **Defend** tab shows [a vendor-neutral technical guide](dist/defence-guide.md) to detection, exposure, response and lateral movement. It is design guidance and needs local testing.
+The **Defend** tab shows [a vendor-neutral technical guide](dist/defence-guide.md) to detection, exposure, response and lateral movement. It includes 11 attack vectors reported for ARTEX and similar agentic frameworks. It is design guidance and needs local testing.
 
 ## Live headlines and alerts
 
@@ -118,4 +118,4 @@ The **Live** tab shows recent headlines that mention AI in connection with an at
 
 ## Attribution and licence
 
-The tracker was inspired by [Nigel Walsh’s cyber tracker](https://nigelwalsh.com/cyber). Frank Ully’s [AI hacking incidents timeline](https://www.ully.com/en/ai-hacking-incidents/) (CC BY 4.0) helped locate candidate reports, each checked against the linked source. Sentinel Atlas uses its own interface, code and incident summaries. See [LICENSE](LICENSE) for GPLv3 and [asset notices](dist/assets/notices.txt) for map, font and icon licences. Linked publications retain their own rights.
+The tracker was inspired by [Nigel Walsh’s cyber tracker](https://nigelwalsh.com/cyber). Frank Ully’s [AI hacking incidents timeline](https://www.ully.com/en/ai-hacking-incidents/) (CC BY 4.0) helped locate candidate reports, each checked against the linked source. The [ARTEX IOCs](https://github.com/CipherCortex/artex-iocs) repository by Cipher Cortex (MIT) provided leads for the agentic attack vectors. No indicators from it are republished here. Sentinel Atlas uses its own interface, code and incident summaries. See [LICENSE](LICENSE) for GPLv3 and [asset notices](dist/assets/notices.txt) for map, font and icon licences. Linked publications retain their own rights.

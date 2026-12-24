@@ -228,8 +228,8 @@ test('the defence guide renders fully and escapes markup', () => {
   runInContext(load('defend.js').toString(), ctx);
   const show = (text) => runInContext('renderGuide', ctx)(text);
   const html = show(load('defence-guide.md').toString());
-  assert.equal(html.match(/<h2>/g).length, 10);
-  assert.equal(html.match(/<table>/g).length, 5);
+  assert.equal(html.match(/<h2>/g).length, 11);
+  assert.equal(html.match(/<table>/g).length, 6);
   assert.doesNotMatch(html, /\*\*|^\||```|https?:/m);
   assert.doesNotMatch(show('<img src=x onerror=1> **<b>**'), /<img/);
 });
