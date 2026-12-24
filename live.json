@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-24T17:15:06Z",
+ "checked": "2026-12-24T17:58:03Z",
  "items": [
   {
    "id": "8f4a60ea774d27e1",
@@ -1136,7 +1136,7 @@
   },
   {
    "name": "The Register",
-   "ok": false
+   "ok": true
   },
   {
    "name": "Securelist",
