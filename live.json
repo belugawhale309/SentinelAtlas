@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-24T14:49:55Z",
+ "checked": "2026-12-24T15:34:52Z",
  "items": [
   {
    "id": "36c2ddd650679d7a",
@@ -1022,17 +1022,6 @@
    "seen": "2026-12-23T16:40:18Z",
    "country": "Unspecified",
    "region": "Unspecified",
-   "priority": true
-  },
-  {
-   "id": "f082c606ec2f00a3",
-   "title": "US Justice Department caught up in AI-powered NemesIIS hacking spree",
-   "url": "https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290",
-   "source": "The Register",
-   "published": "2026-12-17T15:34:00Z",
-   "seen": "2026-12-23T16:40:18Z",
-   "country": "United States",
-   "region": "North America",
    "priority": true
   }
  ],
