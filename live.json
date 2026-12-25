@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-25T10:54:01Z",
+ "checked": "2026-12-25T11:34:42Z",
  "items": [
   {
    "id": "8f4a60ea774d27e1",
@@ -1056,17 +1056,6 @@
    "country": "Unspecified",
    "region": "Unspecified",
    "priority": true
-  },
-  {
-   "id": "7aa757f5d3edf31d",
-   "title": "How to Prove Your AI Guardrails Stop Real Attacks",
-   "url": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
-   "source": "The Hacker News",
-   "published": "2026-12-18T11:25:19Z",
-   "seen": "2026-12-23T16:40:18Z",
-   "country": "Unspecified",
-   "region": "Unspecified",
-   "priority": false
   }
  ],
  "sources": [
