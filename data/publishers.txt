@@ -13,6 +13,7 @@ blogs.jpcert.or.jp
 botpress.com
 cert.gov.ua
 cioafrica.co
+content.govdelivery.com
 csirt.divd.nl
 cursor.com
 docs.litellm.ai
@@ -61,11 +62,13 @@ www.gov.uk
 www.hanpass.com
 www.heise.de
 www.helpnetsecurity.com
+www.iefimerida.gr
 www.insurancejournal.com
 www.japantimes.co.jp
 www.jarvi.tech
 www.lupovis.io
 www.microsoft.com
+www.papercut.com
 www.perplexity.ai
 www.planet-ic.de
 www.pna.gov.ph
