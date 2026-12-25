@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-25T05:18:48Z",
+ "checked": "2026-12-25T06:13:26Z",
  "items": [
   {
    "id": "8f4a60ea774d27e1",
@@ -1067,17 +1067,6 @@
    "country": "Unspecified",
    "region": "Unspecified",
    "priority": false
-  },
-  {
-   "id": "e5c3fe598c2d5f28",
-   "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
-   "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
-   "source": "The Hacker News",
-   "published": "2026-12-18T05:21:43Z",
-   "seen": "2026-12-23T16:40:18Z",
-   "country": "Unspecified",
-   "region": "Unspecified",
-   "priority": true
   }
  ],
  "sources": [
