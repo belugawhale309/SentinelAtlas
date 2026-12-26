@@ -53,6 +53,36 @@
   },
   {
     "date": "2026-12-23",
+    "org": "Pampanga law-enforcement impersonation campaign",
+    "country": "Philippines",
+    "sector": "Consumers",
+    "method": "Deepfake video",
+    "outcome": "Attempted",
+    "data": "Unknown",
+    "summary": "The Philippine National Bureau of Investigation dismantled a scam operation in Pampanga. Investigators said it used deepfakes to impersonate US law-enforcement officers and demand payments from people accused of fictitious violations.",
+    "source": "The Philippine Star",
+    "url": "https://www.philstar.com/nation/2026/12/25/2579025/nbi-rescues-22-ai-powered-scam-hub-pampanga",
+    "date_url": "https://www.abs-cbn.com/news/regions/2026/12/23/nbi-rescues-22-victims-from-alleged-scam-hub-in-pampanga-1404",
+    "related": [
+      {
+        "name": "Federal Bureau of Investigation",
+        "type": "Organisation",
+        "link": "Agency impersonated by scammers"
+      }
+    ],
+    "impact": null,
+    "unit": null,
+    "qualifier": "",
+    "role": "AI-enabled",
+    "id": "SA-0113",
+    "campaign": true,
+    "source_kind": "Reporting",
+    "evidence": "NBI director Melvin Matibag attributed the impersonation to AI-generated or manipulated faces and voices. ABS-CBN reported the NBI raid on 22 December and published its account on 23 December. The reported demands do not establish a victim payment.",
+    "reviewed": "2026-12-26",
+    "observed": "2026-12-22"
+  },
+  {
+    "date": "2026-12-23",
     "org": "Russian online services provider and partners",
     "country": "Russia",
     "sector": "Technology",

@@ -45,6 +45,7 @@ techcentral.co.za
 techcrunch.com
 unit42.paloaltonetworks.com
 www.abc.net.au
+www.abs-cbn.com
 www.anthropic.com
 www.asiae.co.kr
 www.bankshift.no
@@ -70,6 +71,7 @@ www.lupovis.io
 www.microsoft.com
 www.papercut.com
 www.perplexity.ai
+www.philstar.com
 www.planet-ic.de
 www.pna.gov.ph
 www.police.gov.sg

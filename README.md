@@ -28,7 +28,7 @@ Confidence here is a judgement about each part of the project, with its reason. 
 |---|---|---|
 | Reports match their cited sources | **High** | Each source is reviewed before entry. Automated checks cover dates, IDs, links and required fields. |
 | Counts, filters and charts match the dataset | **High** | Native and WebAssembly tests run on every change. |
-| An incident took place as described | **Medium to high** | Of the 85 reports, 35 are disclosures by an affected organisation or product vendor, 16 are direct research, 6 come from authorities and 28 are attributed reporting. |
+| An incident took place as described | **Medium to high** | Of the 86 reports, 35 are disclosures by an affected organisation or product vendor, 16 are direct research, 6 come from authorities and 29 are attributed reporting. |
 | AI was used in the attack | **Medium** | Many claims come from victims or investigators and cannot be checked independently. Some are disputed. |
 | Global coverage | **Low** | The collection is selective. A country with few or no reports is not necessarily safer. |
 | Live headlines | **Low** | Matched automatically and not reviewed. Some may be wrong or unrelated to AI attacks. |
@@ -54,7 +54,7 @@ For example, search **ARTEX** on the AI-enabled view and open the knowledge grap
 
 ## How to interpret the data
 
-- The 25 December 2026 release includes **77 AI-enabled reports** and **8 reports on AI targets**. Each record includes a source URL, a short evidence note and a review date. The app displays the latest review date dynamically. Coverage is selective and time-limited. It does not estimate total global incidence or the current security posture of any organisation.
+- The 26 December 2026 release includes **78 AI-enabled reports** and **8 reports on AI targets**. Each record includes a source URL, a short evidence note and a review date. The app displays the latest review date dynamically. Coverage is selective and time-limited. It does not estimate total global incidence or the current security posture of any organisation.
 - The reviewed collection has no live attack simulations, sample records, generated severity scores or extrapolated victims. Data comes from disclosures, direct research, public authorities and reporting tied to an identified source. Attribution belongs to those publishers. Reporting can be amended or disputed.
 - The unit is a report about one organisation or one grouped campaign. An unnamed campaign contributes one report even if it describes many devices or targets. Different organisations may separately disclose connected incidents. Countries represent an affected operation or an organisation’s home market. Multi-country and unspecified locations use **Global**. Markers do not geolocate attackers.
 - An **AI-enabled** entry needs explicit evidence of malicious AI use, including voice imitation, AI-assisted impersonation, agent activity or assistance after initial access. An **AI-targeted** entry needs evidence concerning a model, AI deployment, credentials, model data or an AI software component. Records enter only one category.
