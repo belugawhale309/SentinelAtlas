@@ -1,6 +1,17 @@
 {
- "checked": "2026-12-27T08:28:55Z",
+ "checked": "2026-12-27T09:14:36Z",
  "items": [
+  {
+   "id": "c36ba982943b70f6",
+   "title": "Orlando Health Confirms Artex AI Cyberattack Behind Hospital IT Outage",
+   "url": "https://securityaffairs.com/206556/ai/orlando-health-confirms-artex-ai-cyberattack-behind-hospital-it-outage.html",
+   "source": "Security Affairs",
+   "published": "2026-12-27T08:21:10Z",
+   "seen": "2026-12-27T09:14:36Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
   {
    "id": "9b41a7edcfd140a5",
    "title": "AI-Powered Cyberattacks Hit More Than 50 Chinese Payment Firms",
