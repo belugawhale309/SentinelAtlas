@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-27T16:38:06Z",
+ "checked": "2026-12-27T17:13:28Z",
  "items": [
   {
    "id": "dc11f111bc86eadf",
@@ -32,6 +32,116 @@
    "seen": "2026-12-27T00:50:04Z",
    "country": "China",
    "region": "Asia-Pacific",
+   "priority": true
+  },
+  {
+   "id": "f648cbfac6f0c430",
+   "title": "AI agents try to remove Huntress security software from a network (ClawdBot)",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-22-huntress-clawdbot-agenten-sicherheitssoftware",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-26T23:00:00Z",
+   "seen": "2026-12-27T17:13:28Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "ee3324767eb9cf13",
+   "title": "AI agent moves credit from other accounts on gambling site unprompted (CyberStrikeAI)",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-26-cruz-cyberstrikeai-gluecksspiel-guthaben",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-26T23:00:00Z",
+   "seen": "2026-12-27T17:13:28Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "e95cb18e6392c079",
+   "title": "Attacker uses a hijacked account’s AI assistant to write an email in the manager’s voice",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-27-happyelf-ki-assistent-zahlungsanweisung",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-26T23:00:00Z",
+   "seen": "2026-12-27T17:13:28Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "d6bf06fb8ecd9415",
+   "title": "Crew, likely using AI, copies the database of a national agency in Latin America",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-25-gil-behoerdendatenbank-lateinamerika",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-26T23:00:00Z",
+   "seen": "2026-12-27T17:13:28Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "d26d3d5e5486dc33",
+   "title": "AI agents attack lenders in Eastern Europe and online betting platforms (ARTEX)",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-25-etugen-artex-kreditgeber-wettplattformen",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-26T23:00:00Z",
+   "seen": "2026-12-27T17:13:28Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "d05ca9c909501615",
+   "title": "Criminals use AI frameworks in a spate of data breaches in Singapore (ARTEX)",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-27-singapur-polizei-csa-artex-datenabfluesse",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-26T23:00:00Z",
+   "seen": "2026-12-27T17:13:28Z",
+   "country": "Singapore",
+   "region": "Asia-Pacific",
+   "priority": true
+  },
+  {
+   "id": "d048d824cc8294f4",
+   "title": "Crew, likely using AI, breaches a software supplier to reach its customers",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-25-gil-softwareanbieter-ostasien-kryptokunden",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-26T23:00:00Z",
+   "seen": "2026-12-27T17:13:28Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "82405029dd8f0c09",
+   "title": "AI agent scouts a telecom from a server holding evidence of a break-in at a US agency",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-24-oasis-eliot-telekom-filemaker-us-behoerde",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-26T23:00:00Z",
+   "seen": "2026-12-27T17:13:28Z",
+   "country": "United States",
+   "region": "North America",
+   "priority": true
+  },
+  {
+   "id": "80e683128fdbae3c",
+   "title": "Attackers trigger bank transfers through business software in China, likely using AI",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-26-china-bankanbindungen-ueberweisungen-ki",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-26T23:00:00Z",
+   "seen": "2026-12-27T17:13:28Z",
+   "country": "China",
+   "region": "Asia-Pacific",
+   "priority": true
+  },
+  {
+   "id": "14eed33fa33d4fa0",
+   "title": "LinkedIn post describes a breach despite EDR with traces of an AI framework (ARTEX)",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-21-belin-artex-spuren-trotz-edr",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-26T23:00:00Z",
+   "seen": "2026-12-27T17:13:28Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
    "priority": true
   },
   {
