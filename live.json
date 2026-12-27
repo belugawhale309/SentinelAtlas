@@ -1,6 +1,17 @@
 {
- "checked": "2026-12-26T23:56:15Z",
+ "checked": "2026-12-27T00:50:04Z",
  "items": [
+  {
+   "id": "9b41a7edcfd140a5",
+   "title": "AI-Powered Cyberattacks Hit More Than 50 Chinese Payment Firms",
+   "url": "https://securityaffairs.com/206545/hacking/ai-powered-cyberattacks-hit-more-than-50-chinese-payment-firms.html",
+   "source": "Security Affairs",
+   "published": "2026-12-27T00:02:40Z",
+   "seen": "2026-12-27T00:50:04Z",
+   "country": "China",
+   "region": "Asia-Pacific",
+   "priority": true
+  },
   {
    "id": "d80f9060756f9c31",
    "title": "AI agent breaks in through legacy web application and issues 20,000 commands",
