@@ -1,5 +1,63 @@
 [
   {
+    "date": "2026-12-27",
+    "org": "Mistral AI",
+    "country": "France",
+    "sector": "Technology",
+    "method": "Unauthorised access",
+    "outcome": "Compromised",
+    "data": "Unknown",
+    "summary": "Mistral AI confirmed unauthorised access to a limited set of temporary environments used by its Vibe coding assistant. It decommissioned those environments and notified affected customers. The company did not establish which workspace contents were copied.",
+    "source": "Reuters",
+    "url": "https://www.reuters.com/legal/government/frances-mistral-says-security-incident-hit-sandboxes-2026-12-27/",
+    "related": [
+      {
+        "name": "Mistral Vibe",
+        "type": "Platform",
+        "link": "AI coding service whose sandboxes were accessed"
+      }
+    ],
+    "role": "AI-targeted",
+    "evidence": "Mistral confirmed the incident in a statement reported by Reuters on 27 December. An attributed customer notice identifies the affected service as Vibe. The dates when sandboxes were created do not establish the day of access or detection.",
+    "observed": null,
+    "impact": null,
+    "unit": null,
+    "qualifier": "",
+    "id": "SA-0114",
+    "campaign": false,
+    "source_kind": "Reporting",
+    "reviewed": "2026-12-28"
+  },
+  {
+    "date": "2026-12-24",
+    "org": "Orlando Health",
+    "country": "United States",
+    "sector": "Healthcare",
+    "method": "AI-assisted intrusion",
+    "outcome": "Unclear",
+    "data": "Unknown",
+    "summary": "Orlando Health took some IT systems offline as a precaution after an AI-assisted cyberattack. It reported containment progress and was still working to restore clinical systems in its 27 December update.",
+    "source": "Orlando Health",
+    "url": "https://www.orlandohealth.com/updates",
+    "related": [
+      {
+        "name": "ARTEX",
+        "type": "Platform",
+        "link": "AI-enabled tool identified by Orlando Health"
+      }
+    ],
+    "role": "AI-enabled",
+    "evidence": "The hospital identified ARTEX in its 24 December update. It dates its precautionary shutdown to 20 December without specifying the day attackers acted or the incident was detected. The updates do not establish unauthorised access or patient data exposure.",
+    "observed": null,
+    "impact": null,
+    "unit": null,
+    "qualifier": "",
+    "id": "SA-0115",
+    "campaign": false,
+    "source_kind": "Disclosure",
+    "reviewed": "2026-12-28"
+  },
+  {
     "date": "2026-12-24",
     "org": "DIAS Interbanking Systems",
     "country": "Greece",
