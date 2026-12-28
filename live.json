@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-28T15:08:14Z",
+ "checked": "2026-12-28T15:57:14Z",
  "items": [
   {
    "id": "79be589d0ffd7c15",
@@ -2923,17 +2923,6 @@
    "source": "AI hacking incidents (Frank Ully)",
    "published": "2026-12-21T23:00:00Z",
    "seen": "2026-12-26T19:24:14Z",
-   "country": "Unspecified",
-   "region": "Unspecified",
-   "priority": true
-  },
-  {
-   "id": "91576d581770880a",
-   "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
-   "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
-   "source": "The Hacker News",
-   "published": "2026-12-21T15:10:41Z",
-   "seen": "2026-12-23T16:40:18Z",
    "country": "Unspecified",
    "region": "Unspecified",
    "priority": true
