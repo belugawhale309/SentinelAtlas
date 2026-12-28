@@ -1,6 +1,17 @@
 {
- "checked": "2026-12-28T10:25:00Z",
+ "checked": "2026-12-28T11:17:01Z",
  "items": [
+  {
+   "id": "4e9fd5053e09832a",
+   "title": "Cyberattacks Put Banks on Alert as AI Accelerates Threats Against Financial Institutions",
+   "url": "https://securityaffairs.com/206713/cyber-crime/cyberattacks-put-banks-on-alert-as-ai-accelerates-threats-against-financial-institutions.html",
+   "source": "Security Affairs",
+   "published": "2026-12-28T09:51:00Z",
+   "seen": "2026-12-28T11:17:01Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
   {
    "id": "c421356a8710aa5b",
    "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
@@ -8,6 +19,83 @@
    "source": "The Hacker News",
    "published": "2026-12-28T04:34:56Z",
    "seen": "2026-12-28T05:43:55Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "d3f57bb011bdb782",
+   "title": "Gang points AI agents at the payment channels of Chinese companies (ARTEX)",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-27-360-artex-zahlungswege-firmen-china",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-27T23:00:00Z",
+   "seen": "2026-12-28T11:17:01Z",
+   "country": "China",
+   "region": "Asia-Pacific",
+   "priority": true
+  },
+  {
+   "id": "ae9d91d461c0cfe2",
+   "title": "Attackers breach AI service QommonsAI and use a language model to search for data",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-24-polimill-qommonsai-sprachmodell",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-27T23:00:00Z",
+   "seen": "2026-12-28T11:17:01Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "624198e508e6365d",
+   "title": "Indian investigators see attack on payment service Omniware as part of an AI crime wave",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-28-omniware-auszahlungen-ki-welle",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-27T23:00:00Z",
+   "seen": "2026-12-28T11:17:01Z",
+   "country": "India",
+   "region": "Asia-Pacific",
+   "priority": true
+  },
+  {
+   "id": "4b2deccc1e33ff7d",
+   "title": "AI agents attack systems across Uzbekistan but refuse some orders (CaravanCrawler)",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-28-group-ib-caravancrawler-usbekistan",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-27T23:00:00Z",
+   "seen": "2026-12-28T11:17:01Z",
+   "country": "Uzbekistan",
+   "region": "Asia-Pacific",
+   "priority": true
+  },
+  {
+   "id": "0df9949390dc4127",
+   "title": "AI agent spends ten hours attacking F-Office’s Word file checker without success",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-27-solmaz-f-office-ki-agent-word-pruefdienst",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-27T23:00:00Z",
+   "seen": "2026-12-28T11:17:01Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "0de0a90f6106f751",
+   "title": "Attackers allegedly use AI tools to steal funds from Indian payment service Pay Fin",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-28-pay-fin-ki-werkzeuge-auszahlungen",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-27T23:00:00Z",
+   "seen": "2026-12-28T11:17:01Z",
+   "country": "India",
+   "region": "Asia-Pacific",
+   "priority": true
+  },
+  {
+   "id": "00f8ccf919b13208",
+   "title": "AI breaks into e-commerce platform and probes its payment interfaces",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-28-knownsec-e-commerce-plattform-ki-zahlungssysteme",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-27T23:00:00Z",
+   "seen": "2026-12-28T11:17:01Z",
    "country": "Unspecified",
    "region": "Unspecified",
    "priority": true
@@ -22,6 +110,17 @@
    "country": "Unspecified",
    "region": "Unspecified",
    "priority": true
+  },
+  {
+   "id": "38f1f77eaaaa567d",
+   "title": "Interbank amplía detalles del ciberataque y las llaves",
+   "url": "https://ciberlatam.com/noticias/interbank-suspendio-canales-amenaza-digital",
+   "source": "CiberLATAM",
+   "published": "2026-12-27T11:15:00Z",
+   "seen": "2026-12-28T11:17:01Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": false
   },
   {
    "id": "c36ba982943b70f6",
