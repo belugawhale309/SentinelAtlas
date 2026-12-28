@@ -1,6 +1,17 @@
 {
- "checked": "2026-12-28T17:34:56Z",
+ "checked": "2026-12-28T18:21:42Z",
  "items": [
+  {
+   "id": "24975361ccfe1680",
+   "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+   "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+   "source": "The Hacker News",
+   "published": "2026-12-28T17:00:39Z",
+   "seen": "2026-12-28T18:21:42Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
   {
    "id": "ec32aff81c0dc9d8",
    "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
