@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29T11:22:23Z",
+ "checked": "2026-12-29T12:08:02Z",
  "items": [
   {
    "id": "aa06663b720b9e02",
@@ -2691,28 +2691,6 @@
    "url": "https://securityaffairs.com/206169/hacking/ai-agents-target-over-130-defense-and-aerospace-organizations-in-hacking-campaign.html",
    "source": "Security Affairs",
    "published": "2026-12-22T14:28:09Z",
-   "seen": "2026-12-23T16:40:18Z",
-   "country": "Unspecified",
-   "region": "Unspecified",
-   "priority": true
-  },
-  {
-   "id": "93c06b4131338613",
-   "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
-   "url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
-   "source": "The Hacker News",
-   "published": "2026-12-22T12:00:00Z",
-   "seen": "2026-12-23T16:40:18Z",
-   "country": "Unspecified",
-   "region": "Unspecified",
-   "priority": true
-  },
-  {
-   "id": "70d820187e887d4f",
-   "title": "Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack",
-   "url": "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108",
-   "source": "The Register",
-   "published": "2026-12-22T11:26:00Z",
    "seen": "2026-12-23T16:40:18Z",
    "country": "Unspecified",
    "region": "Unspecified",
