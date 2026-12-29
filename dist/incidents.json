@@ -30,6 +30,35 @@
   },
   {
     "date": "2026-12-24",
+    "org": "AdalFlow",
+    "country": "Global",
+    "sector": "Technology",
+    "method": "Supply chain",
+    "outcome": "Compromised",
+    "data": "Unknown",
+    "summary": "Attackers published nine tampered releases of AdalFlow, an open-source toolkit for building AI applications, to the Python Package Index. The registry subsequently removed the affected packages from public distribution.",
+    "source": "StepSecurity",
+    "url": "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
+    "related": [
+      {
+        "name": "PyPI",
+        "type": "Platform",
+        "link": "Registry that distributed the tampered project releases"
+      }
+    ],
+    "impact": null,
+    "unit": null,
+    "qualifier": "",
+    "role": "AI-targeted",
+    "id": "SA-0116",
+    "campaign": false,
+    "source_kind": "Research",
+    "evidence": "StepSecurity detected the first malicious release on 24 December and confirmed nine tampered AdalFlow releases in its analysis. The Hacker News reported the final scope on 28 December. Published package counts do not establish how many downstream systems were compromised.",
+    "reviewed": "2026-12-29",
+    "observed": "2026-12-24"
+  },
+  {
+    "date": "2026-12-24",
     "org": "Orlando Health",
     "country": "United States",
     "sector": "Healthcare",
