@@ -1,6 +1,17 @@
 {
- "checked": "2026-12-29T06:13:02Z",
+ "checked": "2026-12-29T07:40:33Z",
  "items": [
+  {
+   "id": "6fd623f67456b912",
+   "title": "AI agent attacks are noisy, predictable and beatable, says Defused CEO",
+   "url": "https://www.helpnetsecurity.com/2026/12/29/simo-kohonen-defused-ai-agent-attacks/",
+   "source": "Help Net Security",
+   "published": "2026-12-29T07:00:55Z",
+   "seen": "2026-12-29T07:40:33Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
   {
    "id": "24975361ccfe1680",
    "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
@@ -2691,17 +2702,6 @@
    "url": "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108",
    "source": "The Register",
    "published": "2026-12-22T11:26:00Z",
-   "seen": "2026-12-23T16:40:18Z",
-   "country": "Unspecified",
-   "region": "Unspecified",
-   "priority": true
-  },
-  {
-   "id": "b5cae896428d8e68",
-   "title": "Attacks Using AI Agents to Exploit a .NET Framework Vulnerability (CVE-2026-142748)",
-   "url": "https://blogs.jpcert.or.jp/en/2026/12/ai_using_nemesiis.html",
-   "source": "JPCERT/CC",
-   "published": "2026-12-22T06:57:00Z",
    "seen": "2026-12-23T16:40:18Z",
    "country": "Unspecified",
    "region": "Unspecified",
