@@ -1,6 +1,17 @@
 {
- "checked": "2026-12-29T15:45:57Z",
+ "checked": "2026-12-29T16:33:57Z",
  "items": [
+  {
+   "id": "b167ab7c5212f05a",
+   "title": "Testing environment for two AI models penetrated by attacker, Google says",
+   "url": "https://therecord.media/google-gemini-cyberattack-ai",
+   "source": "The Record",
+   "published": "2026-12-29T15:45:00Z",
+   "seen": "2026-12-29T16:33:57Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
   {
    "id": "a065df662eb9060f",
    "title": "A Defensive Framework to Mitigate Agentic Attacks",
