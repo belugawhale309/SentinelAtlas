@@ -1,6 +1,17 @@
 {
- "checked": "2026-12-29T21:28:10Z",
+ "checked": "2026-12-29T22:11:17Z",
  "items": [
+  {
+   "id": "4b651ebd2a960315",
+   "title": "Hackers Breach Google Testing Environment and Steal Gemini Code",
+   "url": "https://securityaffairs.com/206852/ai/hackers-breach-google-testing-environment-and-steal-gemini-code.html",
+   "source": "Security Affairs",
+   "published": "2026-12-29T21:11:23Z",
+   "seen": "2026-12-29T22:11:17Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": false
+  },
   {
    "id": "d23502cb5f104944",
    "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
