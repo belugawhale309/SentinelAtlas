@@ -1,6 +1,17 @@
 {
- "checked": "2026-12-29T07:40:33Z",
+ "checked": "2026-12-29T08:37:56Z",
  "items": [
+  {
+   "id": "aa06663b720b9e02",
+   "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+   "source": "The Hacker News",
+   "published": "2026-12-29T07:50:25Z",
+   "seen": "2026-12-29T08:37:56Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": false
+  },
   {
    "id": "6fd623f67456b912",
    "title": "AI agent attacks are noisy, predictable and beatable, says Defused CEO",
