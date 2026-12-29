@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29T04:46:14Z",
+ "checked": "2026-12-29T06:13:02Z",
  "items": [
   {
    "id": "24975361ccfe1680",
@@ -2702,17 +2702,6 @@
    "url": "https://blogs.jpcert.or.jp/en/2026/12/ai_using_nemesiis.html",
    "source": "JPCERT/CC",
    "published": "2026-12-22T06:57:00Z",
-   "seen": "2026-12-23T16:40:18Z",
-   "country": "Unspecified",
-   "region": "Unspecified",
-   "priority": true
-  },
-  {
-   "id": "786cf8adb2414a04",
-   "title": "CBK Tightens AI Rules For Payment Providers Over Identity Fraud",
-   "url": "https://cioafrica.co/cbk-tightens-ai-rules-for-payment-providers-over-identity-fraud/",
-   "source": "CIO Africa",
-   "published": "2026-12-22T05:35:09Z",
    "seen": "2026-12-23T16:40:18Z",
    "country": "Unspecified",
    "region": "Unspecified",
