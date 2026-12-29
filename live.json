@@ -1,6 +1,17 @@
 {
- "checked": "2026-12-29T12:08:02Z",
+ "checked": "2026-12-29T13:07:12Z",
  "items": [
+  {
+   "id": "a065df662eb9060f",
+   "title": "A Defensive Framework to Mitigate Agentic Attacks",
+   "url": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
+   "source": "The Hacker News",
+   "published": "2026-12-29T12:15:11Z",
+   "seen": "2026-12-29T13:07:12Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
   {
    "id": "aa06663b720b9e02",
    "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
