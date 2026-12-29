@@ -1,6 +1,17 @@
 {
- "checked": "2026-12-29T16:33:57Z",
+ "checked": "2026-12-29T17:27:11Z",
  "items": [
+  {
+   "id": "d23502cb5f104944",
+   "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+   "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+   "source": "The Hacker News",
+   "published": "2026-12-29T16:11:48Z",
+   "seen": "2026-12-29T17:27:11Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
   {
    "id": "b167ab7c5212f05a",
    "title": "Testing environment for two AI models penetrated by attacker, Google says",
