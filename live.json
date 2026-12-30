@@ -1,6 +1,17 @@
 {
- "checked": "2026-12-30T19:38:34Z",
+ "checked": "2026-12-30T20:27:04Z",
  "items": [
+  {
+   "id": "c11289c63ba1ddd3",
+   "title": "Wyoming Declares Cyber Emergency After Wave of Attacks on State Systems",
+   "url": "https://securityaffairs.com/206926/cyber-crime/wyoming-declares-cyber-emergency-after-wave-of-attacks-on-state-systems.html",
+   "source": "Security Affairs",
+   "published": "2026-12-30T18:51:32Z",
+   "seen": "2026-12-30T20:27:04Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": false
+  },
   {
    "id": "c10f3ac015757034",
    "title": "AI agents breached dozens of systems in Uzbekistan hacking campaign",
