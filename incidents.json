@@ -1,5 +1,35 @@
 [
   {
+    "date": "2026-12-29",
+    "org": "Google",
+    "country": "United States",
+    "sector": "Technology",
+    "method": "Unauthorised access",
+    "outcome": "Compromised",
+    "data": "Unknown",
+    "summary": "Google confirmed that an attacker copied code from two Gemini 4 models in a standalone cloud testing environment. Google blocked the access and reported no signs of model tampering or unauthorised access to customer, user or training data.",
+    "source": "Google",
+    "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+    "date_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm",
+    "related": [
+      {
+        "name": "Gemini",
+        "type": "Platform",
+        "link": "AI models whose code was copied"
+      }
+    ],
+    "impact": null,
+    "unit": null,
+    "qualifier": "",
+    "role": "AI-targeted",
+    "id": "SA-0117",
+    "campaign": false,
+    "source_kind": "Disclosure",
+    "evidence": "Google’s statement and Alphabet’s 29 December SEC filing identify the targeted Gemini testing environment and confirm that code was copied. Both date the intrusion to 24 and 25 December. The observed date records the first of those days.",
+    "reviewed": "2026-12-30",
+    "observed": "2026-12-24"
+  },
+  {
     "date": "2026-12-27",
     "org": "Mistral AI",
     "country": "France",
@@ -117,10 +147,10 @@
     "method": "AI-assisted intrusion",
     "outcome": "Unclear",
     "data": "Unknown",
-    "summary": "PaperCut warned that attackers were using AI in an active wave of attacks against customer-operated print management servers. Its initial advisory did not identify affected organisations or describe the outcome for individual customers.",
+    "summary": "PaperCut reported an AI-assisted campaign against customer-operated print management servers. Its 29 December bulletin released fixes and cited credible intelligence of active exploitation. It did not identify affected customers or establish what happened on individual servers.",
     "source": "PaperCut",
-    "url": "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/",
-    "evidence": "The vendor’s 24 December advisory cites confidential briefings from security researchers about AI-assisted attacks in progress and distinguishes them from the vendor’s own security testing. The advisory gives no affected country or incident day.",
+    "url": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
+    "evidence": "PaperCut identified AI-assisted targeting in its 24 December advance notice and cited additional active exploitation intelligence in its 29 December bulletin. The vendor said its visibility into individual environments was limited. The campaign has no confirmed customer-level outcome or precise incident day in the public bulletin.",
     "related": [
       {
         "name": "PaperCut NG/MF",
@@ -136,7 +166,8 @@
     "qualifier": "",
     "role": "AI-enabled",
     "id": "SA-0111",
-    "reviewed": "2026-12-25"
+    "reviewed": "2026-12-30",
+    "date_url": "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/"
   },
   {
     "date": "2026-12-23",
