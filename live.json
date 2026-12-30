@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-30T08:40:22Z",
+ "checked": "2026-12-30T09:32:49Z",
  "items": [
   {
    "id": "67cf29e84d571cbd",
@@ -1668,17 +1668,6 @@
    "url": "https://databreaches.net/2026/12/23/ivanti-shuts-down-itsm-cloud-services-after-ai-driven-cyberattack/",
    "source": "DataBreaches.net",
    "published": "2026-12-23T12:29:14Z",
-   "seen": "2026-12-23T16:40:18Z",
-   "country": "Unspecified",
-   "region": "Unspecified",
-   "priority": true
-  },
-  {
-   "id": "dec2ed7fb8992468",
-   "title": "AI-driven attack forces Ivanti to shut down its cloud ITSM platform",
-   "url": "https://www.helpnetsecurity.com/2026/12/23/ivanti-cloud-itsm-ai-attack-stolen-credentials/",
-   "source": "Help Net Security",
-   "published": "2026-12-23T09:18:19Z",
    "seen": "2026-12-23T16:40:18Z",
    "country": "Unspecified",
    "region": "Unspecified",
