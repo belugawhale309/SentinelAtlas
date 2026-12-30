@@ -1,6 +1,17 @@
 {
- "checked": "2026-12-30T12:43:30Z",
+ "checked": "2026-12-30T13:43:47Z",
  "items": [
+  {
+   "id": "c10f3ac015757034",
+   "title": "AI agents breached dozens of systems in Uzbekistan hacking campaign",
+   "url": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
+   "source": "The Record",
+   "published": "2026-12-30T13:00:00Z",
+   "seen": "2026-12-30T13:43:47Z",
+   "country": "Uzbekistan",
+   "region": "Asia-Pacific",
+   "priority": true
+  },
   {
    "id": "cd764aafcd26bad5",
    "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
