@@ -6,6 +6,7 @@ bdnews24.com
 bedag.ch
 bitrise.io
 blog.apify.com
+blog.google
 blog.knowbe4.com
 blog.lastpass.com
 blog.uxlink.io
@@ -78,6 +79,7 @@ www.pna.gov.ph
 www.police.gov.sg
 www.pushwoosh.com
 www.reuters.com
+www.sec.gov
 www.stepsecurity.io
 www.straiker.ai
 www.theguardian.com
