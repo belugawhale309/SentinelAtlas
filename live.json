@@ -1,6 +1,17 @@
 {
- "checked": "2026-12-30T11:10:49Z",
+ "checked": "2026-12-30T11:53:38Z",
  "items": [
+  {
+   "id": "cd764aafcd26bad5",
+   "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+   "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+   "source": "The Hacker News",
+   "published": "2026-12-30T11:42:48Z",
+   "seen": "2026-12-30T11:53:38Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": false
+  },
   {
    "id": "67cf29e84d571cbd",
    "title": "Security teams rate human threat hunters above LLMs for catching new attacks",
@@ -1701,7 +1712,7 @@
   },
   {
    "name": "Securelist",
-   "ok": false
+   "ok": true
   },
   {
    "name": "DataBreaches.net",
