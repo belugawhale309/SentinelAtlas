@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-30T11:53:38Z",
+ "checked": "2026-12-30T12:43:30Z",
  "items": [
   {
    "id": "cd764aafcd26bad5",
@@ -1657,28 +1657,6 @@
    "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
    "source": "The Hacker News",
    "published": "2026-12-23T15:29:06Z",
-   "seen": "2026-12-23T16:40:18Z",
-   "country": "Unspecified",
-   "region": "Unspecified",
-   "priority": true
-  },
-  {
-   "id": "92804892b8134e21",
-   "title": "Kansas Governor Laura Kelly Issues Disaster Declaration, Executive Order in Response to Cyberattack",
-   "url": "https://databreaches.net/2026/12/23/kansas-governor-laura-kelly-issues-disaster-declaration-executive-order-in-response-to-cyberattack/",
-   "source": "DataBreaches.net",
-   "published": "2026-12-23T12:29:35Z",
-   "seen": "2026-12-23T16:40:18Z",
-   "country": "Unspecified",
-   "region": "Unspecified",
-   "priority": false
-  },
-  {
-   "id": "b220218e8c7d6ebd",
-   "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
-   "url": "https://databreaches.net/2026/12/23/ivanti-shuts-down-itsm-cloud-services-after-ai-driven-cyberattack/",
-   "source": "DataBreaches.net",
-   "published": "2026-12-23T12:29:14Z",
    "seen": "2026-12-23T16:40:18Z",
    "country": "Unspecified",
    "region": "Unspecified",
