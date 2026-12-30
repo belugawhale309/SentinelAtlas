@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-30T07:47:36Z",
+ "checked": "2026-12-30T08:40:22Z",
  "items": [
   {
    "id": "67cf29e84d571cbd",
@@ -1683,28 +1683,6 @@
    "country": "Unspecified",
    "region": "Unspecified",
    "priority": true
-  },
-  {
-   "id": "0fb8d22d48de3ca7",
-   "title": "Defending against agentic attacks without replacing your security stack",
-   "url": "https://www.helpnetsecurity.com/2026/12/23/sola-security-defending-against-agentic-cyberattacks/",
-   "source": "Help Net Security",
-   "published": "2026-12-23T08:08:56Z",
-   "seen": "2026-12-23T16:40:18Z",
-   "country": "Unspecified",
-   "region": "Unspecified",
-   "priority": false
-  },
-  {
-   "id": "4d2284158daea8f5",
-   "title": "U.S. CISA adds ServiceNow and Apple flaws to its Known Exploited Vulnerabilities catalog",
-   "url": "https://securityaffairs.com/206230/hacking/u-s-cisa-adds-servicenow-and-apple-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
-   "source": "Security Affairs",
-   "published": "2026-12-23T07:59:58Z",
-   "seen": "2026-12-23T16:40:18Z",
-   "country": "United States",
-   "region": "North America",
-   "priority": false
   }
  ],
  "sources": [
