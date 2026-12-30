@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-30T14:37:39Z",
+ "checked": "2026-12-30T15:29:46Z",
  "items": [
   {
    "id": "c10f3ac015757034",
@@ -30,6 +30,226 @@
    "source": "Help Net Security",
    "published": "2026-12-30T05:00:04Z",
    "seen": "2026-12-30T05:37:18Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "f9f87810b2143238",
+   "title": "Operator attacks ThinkCMF websites with an AI agent, framing it as a pentest (Hermes)",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-29-lupovis-hermes-thinkcmf-angeblicher-auftrag",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-29T23:00:00Z",
+   "seen": "2026-12-30T15:29:46Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "f956430ff99b0289",
+   "title": "Operator has a Hermes agent attack hundreds of Magento shops, apparently without success",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-29-cruz-hermes-magento-shops-ohne-erfolg",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-29T23:00:00Z",
+   "seen": "2026-12-30T15:29:46Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "e0598f98771bc8fd",
+   "title": "Crypto exchange Ripio pauses services after intrusion, citing threat of AI agents",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-29-ripio-entwicklerrechner-ki-aussage",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-29T23:00:00Z",
+   "seen": "2026-12-30T15:29:46Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "c80a7672c16235f0",
+   "title": "After breach at Hong Kong broker Hung Sing, trade group head says hackers now use AI",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-22-hung-sing-securities-verbandschef-ki-aussage",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-29T23:00:00Z",
+   "seen": "2026-12-30T15:29:46Z",
+   "country": "Hong Kong",
+   "region": "Asia-Pacific",
+   "priority": true
+  },
+  {
+   "id": "c2c2606850878ee3",
+   "title": "US insurer Southern Farm Bureau Life suspects AI behind intrusion attempt",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-29-southern-farm-bureau-life-ki-angriffsversuch",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-29T23:00:00Z",
+   "seen": "2026-12-30T15:29:46Z",
+   "country": "United States",
+   "region": "North America",
+   "priority": true
+  },
+  {
+   "id": "ba9a5d02a3c9302d",
+   "title": "Expert says suspects in theft of French tax data use AI",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-10-29-dgfip-steuerdaten-ki-aussage",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-29T23:00:00Z",
+   "seen": "2026-12-30T15:29:46Z",
+   "country": "France",
+   "region": "Europe",
+   "priority": true
+  },
+  {
+   "id": "8c3548de3175c3b3",
+   "title": "Operator gains sessions on 94 NetScaler endpoints without a login, likely with an AI agent",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-29-socradar-netscaler-94-sitzungen-ki-agent",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-29T23:00:00Z",
+   "seen": "2026-12-30T15:29:46Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "71cb15e2f2bc729c",
+   "title": "Cyber police chief in India says AI agents are behind heists at about 11 banks",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-29-maharashtra-cyber-elf-banken-ki-angabe",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-29T23:00:00Z",
+   "seen": "2026-12-30T15:29:46Z",
+   "country": "India",
+   "region": "Asia-Pacific",
+   "priority": true
+  },
+  {
+   "id": "6ef3ac39a77f6431",
+   "title": "Attacker breaks into Estonia’s state chatbot Bürokratt with an AI framework (ARTEX)",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-29-estland-buerokratt-polizei-artex",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-29T23:00:00Z",
+   "seen": "2026-12-30T15:29:46Z",
+   "country": "Estonia",
+   "region": "Europe",
+   "priority": true
+  },
+  {
+   "id": "671331549a0e763a",
+   "title": "Operator sets AI agents on Indonesian government and state-owned infrastructure (OpenCode)",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-30-security-joes-opencode-staatsbetriebe-indonesien",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-29T23:00:00Z",
+   "seen": "2026-12-30T15:29:46Z",
+   "country": "Indonesia",
+   "region": "Asia-Pacific",
+   "priority": true
+  },
+  {
+   "id": "66bb12b0511d7f8f",
+   "title": "Spain’s traffic authority shuts down online services after suspected AI attack",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-29-spanien-verkehrsbehoerde-dgt-festnahme-ki-werkzeug",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-29T23:00:00Z",
+   "seen": "2026-12-30T15:29:46Z",
+   "country": "Spain",
+   "region": "Europe",
+   "priority": true
+  },
+  {
+   "id": "5cc93e290abedc44",
+   "title": "Security researcher suggests AI attack on help desk service Freshdesk (ARTEX)",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-28-freshdesk-produktionsdatenbanken-artex-vergleich",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-29T23:00:00Z",
+   "seen": "2026-12-30T15:29:46Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "50783371ae1cd51e",
+   "title": "IT company’s CEO sees AI-written code in attack on Belgian party MR (GoonSec)",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-27-mouvement-reformateur-goonsec-ki-angabe",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-29T23:00:00Z",
+   "seen": "2026-12-30T15:29:46Z",
+   "country": "Belgium",
+   "region": "Europe",
+   "priority": true
+  },
+  {
+   "id": "3e6289fcc37d153a",
+   "title": "Operator uses Claude to build a botnet of NAS devices and camera recorders (skynox7)",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-29-skynox7-hermes-claude-botnetz-nas-videorekorder",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-29T23:00:00Z",
+   "seen": "2026-12-30T15:29:46Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "312df9ecbf0371c9",
+   "title": "Operator running an AI agent hits European water utility but gets little (Crush)",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-30-security-joes-crush-wasserversorger-europa",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-29T23:00:00Z",
+   "seen": "2026-12-30T15:29:46Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "2e26ff0a2ac5e81b",
+   "title": "Attacker, possibly using AI, triggers payouts at payment gateway in Africa (ARTEX)",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-30-security-joes-artex-zahlungsgateway-afrika",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-29T23:00:00Z",
+   "seen": "2026-12-30T15:29:46Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "2d388ad595059434",
+   "title": "Attacker used Claude to take over a comics website, victim says",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-29-comic-website-uebernahme-ki-angabe",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-29T23:00:00Z",
+   "seen": "2026-12-30T15:29:46Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "294e1725d2ee6c65",
+   "title": "Attacker suspected of using AI agents reads customer data at cloud provider Alpic",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-28-alpic-cloud-ki-agenten-umgebungsvariablen",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-29T23:00:00Z",
+   "seen": "2026-12-30T15:29:46Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "219e9f0df5282234",
+   "title": "Attacker suspected of using an AI framework reads over 1,000 calendars (Jailbreak Braniac)",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-26-exaforce-jailbreak-braniac",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-29T23:00:00Z",
+   "seen": "2026-12-30T15:29:46Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "04c524511bfd557b",
+   "title": "Amateur uses an AI agent to break into 56 financial and payment companies",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-30-darknavy-ki-agent-137-finanzfirmen",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-29T23:00:00Z",
+   "seen": "2026-12-30T15:29:46Z",
    "country": "Unspecified",
    "region": "Unspecified",
    "priority": true
@@ -1658,17 +1878,6 @@
    "source": "AI hacking incidents (Frank Ully)",
    "published": "2026-12-23T23:00:00Z",
    "seen": "2026-12-24T10:24:26Z",
-   "country": "Unspecified",
-   "region": "Unspecified",
-   "priority": true
-  },
-  {
-   "id": "24fda12c3c3d5b68",
-   "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
-   "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
-   "source": "The Hacker News",
-   "published": "2026-12-23T15:29:06Z",
-   "seen": "2026-12-23T16:40:18Z",
    "country": "Unspecified",
    "region": "Unspecified",
    "priority": true
