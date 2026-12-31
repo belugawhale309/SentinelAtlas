@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31T09:34:30Z",
+ "checked": "2026-12-31T10:28:20Z",
  "items": [
   {
    "id": "0bc9bdddfca4a3fb",
@@ -44,6 +44,17 @@
    "country": "Unspecified",
    "region": "Unspecified",
    "priority": true
+  },
+  {
+   "id": "4aa836e9a665f047",
+   "title": "European banks shut off online services as cyberattacks surge",
+   "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+   "source": "The Record",
+   "published": "2026-12-31T00:00:00Z",
+   "seen": "2026-12-31T10:28:20Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": false
   },
   {
    "id": "c11289c63ba1ddd3",
