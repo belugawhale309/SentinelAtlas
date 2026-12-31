@@ -1,6 +1,17 @@
 {
- "checked": "2026-12-31T08:39:30Z",
+ "checked": "2026-12-31T09:34:30Z",
  "items": [
+  {
+   "id": "0bc9bdddfca4a3fb",
+   "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+   "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+   "source": "The Hacker News",
+   "published": "2026-12-31T08:51:31Z",
+   "seen": "2026-12-31T09:34:30Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": false
+  },
   {
    "id": "3b1c53f6e02305ac",
    "title": "Chicane: Open-source deception proxy for AI attackers",
@@ -1592,17 +1603,6 @@
    "source": "The Hacker News",
    "published": "2026-12-24T16:02:30Z",
    "seen": "2026-12-24T16:25:37Z",
-   "country": "Unspecified",
-   "region": "Unspecified",
-   "priority": true
-  },
-  {
-   "id": "36c2ddd650679d7a",
-   "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
-   "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
-   "source": "The Hacker News",
-   "published": "2026-12-24T09:24:19Z",
-   "seen": "2026-12-24T10:24:26Z",
    "country": "Unspecified",
    "region": "Unspecified",
    "priority": true
