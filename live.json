@@ -1,6 +1,17 @@
 {
- "checked": "2026-12-31T00:41:17Z",
+ "checked": "2026-12-31T01:44:42Z",
  "items": [
+  {
+   "id": "594c819a64f4c7c9",
+   "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+   "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+   "source": "The Hacker News",
+   "published": "2026-12-31T01:14:13Z",
+   "seen": "2026-12-31T01:44:42Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
   {
    "id": "c11289c63ba1ddd3",
    "title": "Wyoming Declares Cyber Emergency After Wave of Attacks on State Systems",
