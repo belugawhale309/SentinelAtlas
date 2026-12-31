@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31T22:57:53Z",
+ "checked": "2026-12-31T23:34:10Z",
  "items": [
   {
    "id": "17b667ecb6cfe8ba",
@@ -1844,7 +1844,7 @@
   },
   {
    "name": "Securelist",
-   "ok": false
+   "ok": true
   },
   {
    "name": "DataBreaches.net",
