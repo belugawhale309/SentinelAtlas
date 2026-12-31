@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31T07:47:12Z",
+ "checked": "2026-12-31T08:39:30Z",
  "items": [
   {
    "id": "3b1c53f6e02305ac",
@@ -1631,11 +1631,11 @@
   },
   {
    "name": "The Register",
-   "ok": false
+   "ok": true
   },
   {
    "name": "Securelist",
-   "ok": false
+   "ok": true
   },
   {
    "name": "DataBreaches.net",
