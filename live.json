@@ -1,6 +1,17 @@
 {
- "checked": "2026-12-31T11:18:16Z",
+ "checked": "2026-12-31T12:00:11Z",
  "items": [
+  {
+   "id": "7ba3c5c714dbf7a8",
+   "title": "Wars, hacks and the AI race top investors’ worries for 2027",
+   "url": "https://techcentral.co.za/geopolitical-risks-2027-investors-war-hacks-ai/289951/",
+   "source": "TechCentral",
+   "published": "2026-12-31T11:58:21Z",
+   "seen": "2026-12-31T12:00:11Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
   {
    "id": "0bc9bdddfca4a3fb",
    "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
@@ -55,6 +66,204 @@
    "country": "Unspecified",
    "region": "Unspecified",
    "priority": false
+  },
+  {
+   "id": "ff12c4f5917847de",
+   "title": "Attackers probe the Dutch financial sector with AI tools (ARTEX)",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-30-niederlande-ncsc-finanzbranche-artex",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-30T23:00:00Z",
+   "seen": "2026-12-31T12:00:11Z",
+   "country": "Netherlands",
+   "region": "Europe",
+   "priority": true
+  },
+  {
+   "id": "e66f48b2227f94e2",
+   "title": "Cambodia’s central bank warns of AI-powered attacks after hackers breach banks",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-26-kambodscha-banken-einbrueche-ueberweisungsgrenze",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-30T23:00:00Z",
+   "seen": "2026-12-31T12:00:11Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "d86dbda82c3d2049",
+   "title": "Attacker hacks Spanish soccer federation’s licensing system, possibly using AI (ARTEX)",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-31-rfef-spanien-lizenzsystem-fenix",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-30T23:00:00Z",
+   "seen": "2026-12-31T12:00:11Z",
+   "country": "Spain",
+   "region": "Europe",
+   "priority": true
+  },
+  {
+   "id": "bbed575c3998380f",
+   "title": "AI agent possibly involved in attack on the Java project Eclipse Adoptium",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-26-eclipse-adoptium-signaturschluessel-ki-agent",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-30T23:00:00Z",
+   "seen": "2026-12-31T12:00:11Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "afafecc225d038ed",
+   "title": "Hackers try to break into supermarket chain Coto with AI agents, news site Infobae says",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-30-coto-supermarktkette-zweiter-angriffsversuch",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-30T23:00:00Z",
+   "seen": "2026-12-31T12:00:11Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "a59c2d08dc4b1a9b",
+   "title": "Attacker uses AI agent to break into Russian interior ministry server (OpenCode)",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-30-malbear-opencode-russisches-innenministerium",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-30T23:00:00Z",
+   "seen": "2026-12-31T12:00:11Z",
+   "country": "Russia",
+   "region": "Europe",
+   "priority": true
+  },
+  {
+   "id": "9085dcd890b979b0",
+   "title": "Extortionist uses AI framework to attack two Mexican agencies (CyberStrikeAI, Hyflock)",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-30-hyflock-cyberstrikeai-energiebehoerden-mexiko",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-30T23:00:00Z",
+   "seen": "2026-12-31T12:00:11Z",
+   "country": "Mexico",
+   "region": "Latin America",
+   "priority": true
+  },
+  {
+   "id": "903f4e68785bf560",
+   "title": "Nepal’s cybersecurity center reports attacks on banks involving AI agents",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-29-nepal-ncsc-warnung-banken-ki-agenten",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-30T23:00:00Z",
+   "seen": "2026-12-31T12:00:11Z",
+   "country": "Nepal",
+   "region": "Asia-Pacific",
+   "priority": true
+  },
+  {
+   "id": "8e3ad4e951dacccb",
+   "title": "Hackers use AI to attack Singapore’s healthcare sector and demand ransom, minister says",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-31-singapur-gesundheitswesen-angriffe-ki-werkzeuge",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-30T23:00:00Z",
+   "seen": "2026-12-31T12:00:11Z",
+   "country": "Singapore",
+   "region": "Asia-Pacific",
+   "priority": true
+  },
+  {
+   "id": "71426ad150a273d8",
+   "title": "Crypto exchange CEX.IO suspects AI tools behind targeted attack on internal services",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-30-cex-io-kryptoboerse-ddos-ki-werkzeuge",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-30T23:00:00Z",
+   "seen": "2026-12-31T12:00:11Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "62ed729d7a843873",
+   "title": "Attackers use AI to exploit a vulnerability at German IT services provider adesso",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-29-adesso-aurum-schwachstelle-ki",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-30T23:00:00Z",
+   "seen": "2026-12-31T12:00:11Z",
+   "country": "Germany",
+   "region": "Europe",
+   "priority": true
+  },
+  {
+   "id": "5cec4964319358e9",
+   "title": "Fashion house Brunello Cucinelli suspects AI tools behind attacks on its systems",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-31-brunello-cucinelli-ki-werkzeuge-erpressung",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-30T23:00:00Z",
+   "seen": "2026-12-31T12:00:11Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "5aade637cf003096",
+   "title": "Hackers increasingly use AI against Pakistan’s financial institutions, central bank says",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-30-pakistan-zentralbank-finanzinstitute-ki-angriffe",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-30T23:00:00Z",
+   "seen": "2026-12-31T12:00:11Z",
+   "country": "Pakistan",
+   "region": "Asia-Pacific",
+   "priority": true
+  },
+  {
+   "id": "39ed74ca01f2f408",
+   "title": "Attacker probably hacked Chinese textile firm with AI framework (CyberStrikeAI, Hyflock)",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-30-hyflock-cyberstrikeai-textilhersteller-china",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-30T23:00:00Z",
+   "seen": "2026-12-31T12:00:11Z",
+   "country": "China",
+   "region": "Asia-Pacific",
+   "priority": true
+  },
+  {
+   "id": "2d1e19324b9a7430",
+   "title": "Attacker has AI agents hunt for LLM keys and citizens’ data for 37 days (ARTEX)",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-30-qianxin-artex-konsole-37-tage",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-30T23:00:00Z",
+   "seen": "2026-12-31T12:00:11Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "16c864a6c81cc11a",
+   "title": "Vienna-based IT services provider ACP tells customers it suffered an AI-assisted attack",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-31-acp-gruppe-ki-gestuetzter-angriff",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-30T23:00:00Z",
+   "seen": "2026-12-31T12:00:11Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "08ad6b0088d86e61",
+   "title": "Hackers use AI to attack banks in the Philippines, cybercrime agency says",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-31-philippinen-cicc-sperre-indikatoren-banken",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-30T23:00:00Z",
+   "seen": "2026-12-31T12:00:11Z",
+   "country": "Philippines",
+   "region": "Asia-Pacific",
+   "priority": true
+  },
+  {
+   "id": "0157830a15b190be",
+   "title": "US firm United Systems suspects AI behind attacks that disrupted utility payments",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-29-united-systems-software-ki-versorger-kentucky",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2026-12-30T23:00:00Z",
+   "seen": "2026-12-31T12:00:11Z",
+   "country": "United States",
+   "region": "North America",
+   "priority": true
   },
   {
    "id": "c11289c63ba1ddd3",
