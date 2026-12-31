@@ -1,6 +1,28 @@
 {
- "checked": "2026-12-31T05:29:33Z",
+ "checked": "2026-12-31T06:27:46Z",
  "items": [
+  {
+   "id": "3b1c53f6e02305ac",
+   "title": "Chicane: Open-source deception proxy for AI attackers",
+   "url": "https://www.helpnetsecurity.com/2026/12/31/chicane-open-source-deception-proxy-ai-attackers/",
+   "source": "Help Net Security",
+   "published": "2026-12-31T06:00:49Z",
+   "seen": "2026-12-31T06:27:46Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "caec728ff40bb6cf",
+   "title": "The identity security blind spots attackers are counting on",
+   "url": "https://www.helpnetsecurity.com/2026/12/31/identity-security-trends-2026-reports/",
+   "source": "Help Net Security",
+   "published": "2026-12-31T05:30:46Z",
+   "seen": "2026-12-31T06:27:46Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": false
+  },
   {
    "id": "594c819a64f4c7c9",
    "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
@@ -1581,17 +1603,6 @@
    "source": "The Hacker News",
    "published": "2026-12-24T09:24:19Z",
    "seen": "2026-12-24T10:24:26Z",
-   "country": "Unspecified",
-   "region": "Unspecified",
-   "priority": true
-  },
-  {
-   "id": "24c79b406697208f",
-   "title": "Cybercriminals find new ways to weaponize AI in Android malware",
-   "url": "https://www.helpnetsecurity.com/2026/12/24/zscaler-ai-powered-android-malware-report/",
-   "source": "Help Net Security",
-   "published": "2026-12-24T06:00:09Z",
-   "seen": "2026-12-24T06:24:06Z",
    "country": "Unspecified",
    "region": "Unspecified",
    "priority": true
