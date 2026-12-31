@@ -1,6 +1,17 @@
 {
- "checked": "2026-12-31T18:00:33Z",
+ "checked": "2026-12-31T18:47:26Z",
  "items": [
+  {
+   "id": "17b667ecb6cfe8ba",
+   "title": "AI Giants Under Attack: Google Suffers Data Theft, Anthropic Stops Intrusion",
+   "url": "https://securityaffairs.com/206971/ai/ai-giants-under-attack-google-suffers-data-theft-anthropic-stops-intrusion.html",
+   "source": "Security Affairs",
+   "published": "2026-12-31T18:11:06Z",
+   "seen": "2026-12-31T18:47:26Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
   {
    "id": "40b52a0648a95bd6",
    "title": "ARTEX Cyberattack Disrupts IT Systems at 28 Orlando Health Hospitals",
@@ -1829,11 +1840,11 @@
   },
   {
    "name": "The Register",
-   "ok": true
+   "ok": false
   },
   {
    "name": "Securelist",
-   "ok": true
+   "ok": false
   },
   {
    "name": "DataBreaches.net",
