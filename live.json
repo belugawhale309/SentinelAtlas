@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31T15:34:02Z",
+ "checked": "2026-12-31T16:27:03Z",
  "items": [
   {
    "id": "40b52a0648a95bd6",
@@ -1826,17 +1826,6 @@
    "country": "Singapore",
    "region": "Asia-Pacific",
    "priority": false
-  },
-  {
-   "id": "7674c36a3ce3926d",
-   "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
-   "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
-   "source": "The Hacker News",
-   "published": "2026-12-24T16:02:30Z",
-   "seen": "2026-12-24T16:25:37Z",
-   "country": "Unspecified",
-   "region": "Unspecified",
-   "priority": true
   }
  ],
  "sources": [
