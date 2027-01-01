@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T12:51:40Z",
+ "checked": "2027-01-01T13:48:23Z",
  "items": [
   {
    "id": "29685a0f1dfa57dd",
@@ -1837,17 +1837,6 @@
    "country": "South Korea",
    "region": "Asia-Pacific",
    "priority": false
-  },
-  {
-   "id": "c40bb7216cabc6a4",
-   "title": "PaperCut Warns of Exploit Chains Targeting Internet-Exposed Servers",
-   "url": "https://securityaffairs.com/206388/security/papercut-warns-of-exploit-chains-targeting-internet-exposed-servers.html",
-   "source": "Security Affairs",
-   "published": "2026-12-25T13:45:20Z",
-   "seen": "2026-12-25T14:54:58Z",
-   "country": "Unspecified",
-   "region": "Unspecified",
-   "priority": false
   }
  ],
  "sources": [
@@ -1873,7 +1862,7 @@
   },
   {
    "name": "The Register",
-   "ok": false
+   "ok": true
   },
   {
    "name": "Securelist",
