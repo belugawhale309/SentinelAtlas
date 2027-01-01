@@ -1,6 +1,17 @@
 {
- "checked": "2027-01-01T01:23:29Z",
+ "checked": "2027-01-01T02:24:09Z",
  "items": [
+  {
+   "id": "982ff20e3d5b95cd",
+   "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+   "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+   "source": "The Hacker News",
+   "published": "2027-01-01T02:03:26Z",
+   "seen": "2027-01-01T02:24:09Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
   {
    "id": "17b667ecb6cfe8ba",
    "title": "AI Giants Under Attack: Google Suffers Data Theft, Anthropic Stops Intrusion",
@@ -1840,11 +1851,11 @@
   },
   {
    "name": "The Register",
-   "ok": false
+   "ok": true
   },
   {
    "name": "Securelist",
-   "ok": false
+   "ok": true
   },
   {
    "name": "DataBreaches.net",
