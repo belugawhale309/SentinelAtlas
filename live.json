@@ -1,6 +1,17 @@
 {
- "checked": "2027-01-02T11:16:19Z",
+ "checked": "2027-01-02T11:52:31Z",
  "items": [
+  {
+   "id": "20c3542296cccc17",
+   "title": "Italian Utility A2A Confirms Data Theft After AI-Assisted Cyberattack, Italian Customers Face Fraud Risks",
+   "url": "https://securityaffairs.com/207064/data-breach/italian-utility-a2a-confirms-data-theft-after-ai-assisted-cyberattack-italian-customers-face-fraud-risks.html",
+   "source": "Security Affairs",
+   "published": "2027-01-02T10:51:51Z",
+   "seen": "2027-01-02T11:52:31Z",
+   "country": "Italy",
+   "region": "Europe",
+   "priority": true
+  },
   {
    "id": "29685a0f1dfa57dd",
    "title": "Cyberattacks Disrupt Services of European Banks",
