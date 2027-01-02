@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-02T12:32:12Z",
+ "checked": "2027-01-02T13:26:17Z",
  "items": [
   {
    "id": "20c3542296cccc17",
@@ -10,6 +10,138 @@
    "seen": "2027-01-02T11:52:31Z",
    "country": "Italy",
    "region": "Europe",
+   "priority": true
+  },
+  {
+   "id": "ffed58f68232b402",
+   "title": "Operator tasks AI framework with attacking seven crypto and card companies (ARTEX)",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2027-01-01-security-joes-artex-karten-krypto-anbieter",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2027-01-01T23:00:00Z",
+   "seen": "2027-01-02T13:26:17Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "d17ce6f1f6bfaa4c",
+   "title": "Blockchain Initia shuts down after three thefts and points to attackers using AI",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-29-initia-blockchain-ende-verweis-ki",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2027-01-01T23:00:00Z",
+   "seen": "2027-01-02T13:26:17Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "cffc53ce6b3e1f6c",
+   "title": "Zendesk discloses breach of its internal support platform, reportedly aided by AI tools",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2027-01-02-zendesk-interner-support-ki-werkzeuge",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2027-01-01T23:00:00Z",
+   "seen": "2027-01-02T13:26:17Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "a6b2247a33e6d587",
+   "title": "AI agent steals data from Belgian insurer and counts 4.6 million “identities”",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2027-01-01-belgischer-versicherer-ki-agent-identitaeten",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2027-01-01T23:00:00Z",
+   "seen": "2027-01-02T13:26:17Z",
+   "country": "Belgium",
+   "region": "Europe",
+   "priority": true
+  },
+  {
+   "id": "a0b5fe42e2475110",
+   "title": "Owner of HR platform EveHR ties breach to global wave of AI-enabled hacking",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-31-evehr-vietnam-datenabfluss-ki-welle",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2027-01-01T23:00:00Z",
+   "seen": "2027-01-02T13:26:17Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "9201d6858a4d8759",
+   "title": "Unknown attackers hit Slovenian bank DBS, apparently using AI, media report says",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-29-slowenien-dezelna-banka-rtv-slo-ki",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2027-01-01T23:00:00Z",
+   "seen": "2027-01-02T13:26:17Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "7819407c52ce6a6e",
+   "title": "Operator running the AI agent Hermes maps a US manufacturer’s internal network (Svyazka-X)",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2027-01-01-security-joes-hermes-us-hersteller",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2027-01-01T23:00:00Z",
+   "seen": "2027-01-02T13:26:17Z",
+   "country": "United States",
+   "region": "North America",
+   "priority": true
+  },
+  {
+   "id": "4f73af4ba900dd31",
+   "title": "LNbits creator suspects AI behind theft from Alby Hub Bitcoin wallets (ARTEX)",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2027-01-02-alby-hub-bitcoin-wallets-artex-vermutung",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2027-01-01T23:00:00Z",
+   "seen": "2027-01-02T13:26:17Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
+   "priority": true
+  },
+  {
+   "id": "48270190154e996d",
+   "title": "Croatia’s data protection agency says attacks on banks very likely involved AI",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-30-kroatien-azop-banken-pbz-otp",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2027-01-01T23:00:00Z",
+   "seen": "2027-01-02T13:26:17Z",
+   "country": "Croatia",
+   "region": "Europe",
+   "priority": true
+  },
+  {
+   "id": "30384835de073fda",
+   "title": "Serbia’s central bank sees signs of AI framework in financial-sector incidents (ARTEX)",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2027-01-01-serbien-nbs-finanzsektor-artex",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2027-01-01T23:00:00Z",
+   "seen": "2027-01-02T13:26:17Z",
+   "country": "Serbia",
+   "region": "Europe",
+   "priority": true
+  },
+  {
+   "id": "1258f145862db3ee",
+   "title": "After attack on Estonia’s Holm Bank, privacy regulator points to AI in general terms",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2026-12-30-estland-holm-bank-datenschutzaufsicht-ki",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2027-01-01T23:00:00Z",
+   "seen": "2027-01-02T13:26:17Z",
+   "country": "Estonia",
+   "region": "Europe",
+   "priority": true
+  },
+  {
+   "id": "04df5eb0a90a5789",
+   "title": "IoT platform ThingsBoard suspects AI tools behind theft of customer data",
+   "url": "https://www.ully.com/en/ai-hacking-incidents/#vorfall-2027-01-01-thingsboard-cloud-kundendaten-ki-werkzeuge",
+   "source": "AI hacking incidents (Frank Ully)",
+   "published": "2027-01-01T23:00:00Z",
+   "seen": "2027-01-02T13:26:17Z",
+   "country": "Unspecified",
+   "region": "Unspecified",
    "priority": true
   },
   {
